@@ -269,7 +269,7 @@
         <div class="mrec-home-member-copy">
             <h2 id="mrec-home-member-title">Member of MREC?</h2>
             <p>Scan your ID card here ↓</p>
-            <a href="{{ route('contact.index') }}" class="mrec-home-member-link">Go to website</a>
+            <a href="https://mrec-web-ar.vercel.app/" target="_blank" rel="noopener noreferrer" class="mrec-home-member-link">Go to website</a>
         </div>
         <div class="mrec-home-member-cards" aria-label="MREC membership cards">
             <img src="{{ asset('asset/images/about/Kartu_Nama_Belakang.png') }}"

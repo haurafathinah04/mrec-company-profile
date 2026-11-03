@@ -16,8 +16,7 @@
     <!-- Tailwind CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
 
-    <!-- Custom CSS Page Wipe -->
-    <link rel="stylesheet" href="{{ asset('css/page-wipe.css') }}">
+    <!-- Custom CSS -->
     <link rel="stylesheet" href="{{ asset('css/mrec-footer.css') }}">
     <link rel="stylesheet" href="{{ asset('css/mrec-hero.css') }}">
 
@@ -40,7 +39,7 @@
     <style>
         @keyframes bounceSlow {
             0%, 100% { transform: translateY(0); }
-            50% { transform: translateY(-6px); }
+            50% { transform: translateY(-8px); }
         }
         .animate-bounce-slow {
             animation: bounceSlow 3s ease-in-out infinite;
@@ -49,35 +48,30 @@
 </head>
 <body class="bg-white text-gray-800 antialiased font-hanken overflow-x-hidden">
 
-    <!-- PANEL WIPER ANIMASI HALAMAN -->
-    <div id="pageWipe" aria-hidden="true">
-        <div class="panel"></div>
-        <div class="ring"></div>
-    </div>
-
     @include('components.navbar')
 
     <main>
         @yield('content')
     </main>
 
-    <!-- FLOATING CARD ID (Draggable) -->
+    <!-- FLOATING CARD ID (Draggable & Diberi jarak aman dikit dari garis tepi) -->
     <div id="draggableCard" 
-         class="fixed bottom-6 right-6 z-50 touch-none select-none cursor-grab active:cursor-grabbing">
+         class="fixed bottom-3 right-3 z-50 touch-none select-none cursor-grab active:cursor-grabbing">
         <div class="flex flex-col items-center bg-transparent p-0 border-0 shadow-none">
             
-            <!-- Gambar Card Flow -->
-            <div class="relative w-44 sm:w-52 h-auto mb-2.5 pointer-events-none">
+            <!-- Gambar Kartu (Lebar 380px, digeser ke kiri agar center, jarak bawah rapat mb-1) -->
+            <div class="relative mb-1 pointer-events-none -translate-x-12" style="width: 380px;">
                 <img src="{{ asset('asset/images/card.png') }}"
                      alt="MREC Card Flow" 
-                     class="w-full h-full object-contain animate-bounce-slow drop-shadow-xl">
+                     class="w-full h-full object-contain animate-bounce-slow drop-shadow-2xl">
             </div>
 
             <!-- Tombol Scan ID Card -->
             <a href="https://mrec-web-ar.vercel.app/" 
                target="_blank" 
                rel="noopener noreferrer" 
-               class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 bg-[#D21502] hover:bg-[#b01101] text-white font-poppins font-semibold text-xs rounded-xl transition-all shadow-lg active:scale-95">
+               style="width: 210px;"
+               class="inline-flex items-center justify-center gap-2 px-4 py-2 bg-[#D21502] hover:bg-[#b01101] text-white font-poppins font-semibold text-xs rounded-xl transition-all shadow-xl active:scale-95">
                 <span>Scan ID Card Here</span>
                 <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
             </a>
@@ -89,8 +83,7 @@
         @include('components.footer')
     @endunless
 
-    <!-- SCRIPT PAGE WIPE & DRAGGABLE LOGIC -->
-    <script src="{{ asset('js/page-wipe.js') }}"></script>
+    <!-- DRAGGABLE LOGIC -->
     <script>
         const card = document.getElementById('draggableCard');
         let isDragging = false;
