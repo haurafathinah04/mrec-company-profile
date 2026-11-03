@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>MREC - Metaverse Research and Experience Center</title>
+    <link rel="icon" type="image/png" href="{{ asset('asset/images/Mrec-logo-favicon.png') }}">
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
