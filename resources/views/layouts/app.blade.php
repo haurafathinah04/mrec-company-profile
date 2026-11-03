@@ -74,7 +74,7 @@
             </div>
 
             <!-- Tombol Scan ID Card -->
-            <a href="https://wa.me/628111434331?text=Halo%20MREC,%20saya%20ingin%20memverifikasi%20ID%20Card%20member" 
+            <a href="https://mrec-web-ar.vercel.app/" 
                target="_blank" 
                rel="noopener noreferrer" 
                class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 bg-[#D21502] hover:bg-[#b01101] text-white font-poppins font-semibold text-xs rounded-xl transition-all shadow-lg active:scale-95">
