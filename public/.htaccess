@@ -13,6 +13,11 @@
     RewriteCond %{HTTP:x-xsrf-token} .
     RewriteRule .* - [E=HTTP_X_XSRF_TOKEN:%{HTTP:X-XSRF-Token}]
 
+    # Keep existing image URLs working after moving static images to asset/images.
+    RewriteRule ^images/(.*)$ asset/images/$1 [L]
+    RewriteRule ^storage/images/(.*)$ asset/images/$1 [L]
+    RewriteRule ^favicon\.(ico|png)$ asset/images/favicon.$1 [L]
+
     # Redirect Trailing Slashes If Not A Folder...
     RewriteCond %{REQUEST_FILENAME} !-d
     RewriteCond %{REQUEST_URI} (.+)/$

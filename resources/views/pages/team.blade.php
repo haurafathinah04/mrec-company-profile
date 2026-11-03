@@ -313,7 +313,7 @@
             </div>
 
             <div class="w-full lg:w-1/2 px-6 sm:px-12 lg:pl-0 lg:pr-16 pb-10 lg:py-6 z-10 flex justify-center lg:justify-end">
-                <img src="{{ asset('images/about/Kartu_Nama_Depan.png') }}" alt="Kartu kontak MREC Telkom University" 
+                <img src="{{ asset('asset/images/about/Kartu_Nama_Depan.png') }}" alt="Kartu kontak MREC Telkom University"
                      class="block w-full max-w-[340px] lg:max-w-[400px] h-auto object-contain animate-float-card" width="340" height="215" loading="lazy">
             </div>
         </div>

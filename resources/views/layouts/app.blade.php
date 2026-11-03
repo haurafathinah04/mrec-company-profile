@@ -53,7 +53,6 @@
     <div id="pageWipe" aria-hidden="true">
         <div class="panel"></div>
         <div class="ring"></div>
-        <div class="mark"></div>
     </div>
 
     @include('components.navbar')
@@ -69,7 +68,7 @@
             
             <!-- Gambar Card Flow -->
             <div class="relative w-44 sm:w-52 h-auto mb-2.5 pointer-events-none">
-                <img src="{{ asset('storage/images/cardflow.png') }}" 
+                <img src="{{ asset('asset/images/card.png') }}"
                      alt="MREC Card Flow" 
                      class="w-full h-full object-contain animate-bounce-slow drop-shadow-xl">
             </div>

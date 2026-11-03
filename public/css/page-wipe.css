@@ -98,72 +98,15 @@
     transform: translate3d(-50%, -50%, 0) scale(1.3) rotate(360deg);
 }
 
-/* 3. LOGO MREC + WATERMARK BATIK DINAMIS */
-#pageWipe .mark {
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    width: min(420px, 80vw);
-    aspect-ratio: 1350/608;
-    transform: translate3d(-50%, -50%, 0) scale(0.7);
-    background: url("../storage/images/LogoMrecBig.png") center/contain no-repeat;
-    opacity: 0;
-    filter: drop-shadow(0 20px 40px rgba(210, 21, 2, 0.4));
-    transition: transform 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.1s, opacity 0.5s ease 0.1s;
-    z-index: 3;
-    will-change: transform, opacity;
-}
-
-#pageWipe .mark::before {
-    content: '';
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    width: 350px;
-    height: 350px;
-    transform: translate3d(-50%, -50%, 0) scale(0.7) rotate(-60deg);
-    background: url("../storage/images/Batik1Light.png") center/contain no-repeat;
-    opacity: 0.25;
-    z-index: -1;
-    pointer-events: none;
-    transition: transform 1.2s cubic-bezier(0.16, 1, 0.3, 1);
-}
-
-#pageWipe.cover .mark {
-    opacity: 1;
-    transform: translate3d(-50%, -50%, 0) scale(1);
-    animation: logoFloat 3s ease-in-out infinite alternate;
-}
-
-#pageWipe.cover .mark::before {
-    transform: translate3d(-50%, -50%, 0) scale(1.15) rotate(0deg);
-    animation: batikSpin 20s linear infinite;
-}
-
-#pageWipe.leave .mark {
-    opacity: 0;
-    transform: translate3d(-50%, -50%, 0) scale(1.2);
-}
-
-/* KEYFRAMES ANIMASI BARU YANG LEBIH HIDUP */
+/* KEYFRAMES ANIMASI */
 @keyframes orbitRotate {
     0% { transform: translate3d(-50%, -50%, 0) rotate(0deg); }
     100% { transform: translate3d(-50%, -50%, 0) rotate(360deg); }
 }
 
-@keyframes batikSpin {
-    0% { transform: translate3d(-50%, -50%, 0) scale(1.15) rotate(0deg); }
-    100% { transform: translate3d(-50%, -50%, 0) scale(1.15) rotate(360deg); }
-}
-
 @keyframes ringPulse {
     0% { box-shadow: 0 0 30px rgba(210, 21, 2, 0.2), inset 0 0 20px rgba(210, 21, 2, 0.1); }
     100% { box-shadow: 0 0 65px rgba(210, 21, 2, 0.45), inset 0 0 40px rgba(210, 21, 2, 0.3); }
-}
-
-@keyframes logoFloat {
-    0% { transform: translate3d(-50%, -50%, 0) translateY(0px) scale(1); }
-    100% { transform: translate3d(-50%, -50%, 0) translateY(-12px) scale(1.04); }
 }
 
 @keyframes lineGlow {

@@ -9,8 +9,13 @@ return new class extends Migration
     public function up(): void
     {
         Schema::table('blogs', function (Blueprint $table) {
-            $table->string('highlight')->after('judul')->nullable(); // Ringkasan singkat
-            $table->text('isi')->after('highlight')->nullable();     // Konten/isi lengkap blog
+            if (!Schema::hasColumn('blogs', 'highlight')) {
+                $table->string('highlight')->nullable();
+            }
+
+            if (!Schema::hasColumn('blogs', 'isi')) {
+                $table->text('isi')->nullable();
+            }
         });
     }
 

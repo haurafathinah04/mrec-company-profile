@@ -13,26 +13,26 @@
                 <p class="mrec-about-intro-copy">Metaverse Research and Experience Center (MREC) at Telkom University is a leading global hub dedicated to advancing innovation, research, and experiential learning in immersive technologies.</p>
                 <a href="{{ route('projects.index') }}" class="mrec-about-project-link">Explore Our Projects</a>
             </div>
-            <img src="{{ asset('images/about/mrec-office.jpg') }}" alt="Metaverse Research &amp; Experience Center office glass sign" class="mrec-about-office" width="720" height="1280" fetchpriority="high">
+            <img src="{{ asset('asset/images/about/mrec-office.jpg') }}" alt="Metaverse Research &amp; Experience Center office glass sign" class="mrec-about-office" width="720" height="1280" fetchpriority="high">
         </div>
     </section>
 
     <section class="mrec-about-start" aria-labelledby="mrec-about-start-title">
-        <img class="mrec-about-motif mrec-about-motif-top" src="{{ asset('images/about/our-start-motif-top-reference.png') }}" alt="" aria-hidden="true" width="248" height="54">
+        <img class="mrec-about-motif mrec-about-motif-top" src="{{ asset('asset/images/about/our-start-motif-top-reference.png') }}" alt="" aria-hidden="true" width="248" height="54">
         <div class="mrec-about-container mrec-about-history">
             <figure class="mrec-about-launch">
                 <h2 id="mrec-about-start-title">OUR START</h2>
-                <img src="{{ asset('images/about/our-start-launch-2023-hd.jpg') }}" alt="MREC launch by KOMINFO at MWC Barcelona 2023" width="1145" height="768" loading="lazy">
+                <img src="{{ asset('asset/images/about/our-start-launch-2023-hd.jpg') }}" alt="MREC launch by KOMINFO at MWC Barcelona 2023" width="1145" height="768" loading="lazy">
                 <figcaption class="mrec-about-caption">MREC Launched by KOMINFO<br>on MWC Barcelona 2023</figcaption>
             </figure>
             <figure class="mrec-about-showcase">
-                <img class="mrec-about-showcase-group" src="{{ asset('images/about/our-start-showcase-group-2024-hd.jpg') }}" alt="MREC and KOMINFO delegation at MWC Barcelona 2024" width="1376" height="768" loading="lazy">
-                <img class="mrec-about-showcase-meeting" src="{{ asset('images/about/our-start-showcase-meeting-2024-hd.jpg') }}" alt="KOMINFO meeting at the MREC showcase in Barcelona 2024" width="768" height="1376" loading="lazy">
-                <img class="mrec-about-showcase-demo" src="{{ asset('images/about/our-start-showcase-demo-2024-hd.jpg') }}" alt="MREC technology demonstration at MWC Barcelona 2024" width="1145" height="768" loading="lazy">
+                <img class="mrec-about-showcase-group" src="{{ asset('asset/images/about/our-start-showcase-group-2024-hd.jpg') }}" alt="MREC and KOMINFO delegation at MWC Barcelona 2024" width="1376" height="768" loading="lazy">
+                <img class="mrec-about-showcase-meeting" src="{{ asset('asset/images/about/our-start-showcase-meeting-2024-hd.jpg') }}" alt="KOMINFO meeting at the MREC showcase in Barcelona 2024" width="768" height="1376" loading="lazy">
+                <img class="mrec-about-showcase-demo" src="{{ asset('asset/images/about/our-start-showcase-demo-2024-hd.jpg') }}" alt="MREC technology demonstration at MWC Barcelona 2024" width="1145" height="768" loading="lazy">
                 <figcaption class="mrec-about-caption">MREC Showcase Launched by KOMINFO<br>on MWC Barcelona 2024</figcaption>
             </figure>
         </div>
-        <img class="mrec-about-motif mrec-about-motif-bottom" src="{{ asset('images/about/our-start-motif-bottom-reference.png') }}" alt="" aria-hidden="true" width="248" height="54">
+        <img class="mrec-about-motif mrec-about-motif-bottom" src="{{ asset('asset/images/about/our-start-motif-bottom-reference.png') }}" alt="" aria-hidden="true" width="248" height="54">
     </section>
 
     <section class="mrec-about-vision" aria-labelledby="mrec-about-vision-title">

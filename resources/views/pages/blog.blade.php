@@ -8,7 +8,7 @@
 <!-- ========================================= -->
 <section class="mrec-blog-hero">
     <div class="mrec-blog-banner">
-        <img src="{{ asset('images/blog/blog-background.jpg') }}" alt="" aria-hidden="true" class="mrec-blog-background">
+        <img src="{{ asset('asset/images/blog/blog-background.jpg') }}" alt="" aria-hidden="true" class="mrec-blog-background">
         <div class="mrec-blog-copy">
             <p class="mrec-blog-eyebrow">MREC BLOG</p>
             <h1>BLOG</h1>
@@ -16,13 +16,13 @@
         </div>
         <div class="mrec-blog-photo" role="group" aria-label="MREC blog and activities">
             <div class="mrec-blog-frame mrec-blog-frame--laptop">
-                <img src="{{ asset('images/blog/blog-laptop.png') }}" alt="Laptop displaying a blog with someone typing" width="478" height="266" decoding="async">
+                <img src="{{ asset('asset/images/blog/blog-laptop.png') }}" alt="Laptop displaying a blog with someone typing" width="478" height="266" decoding="async">
             </div>
             <div class="mrec-blog-frame mrec-blog-frame--bicycle">
-                <img src="{{ asset('images/blog/blog-bicycle-replacement.png') }}" alt="Tampilan pilihan agama dalam lingkungan virtual MREC" width="314" height="329" decoding="async">
+                <img src="{{ asset('asset/images/blog/blog-bicycle-replacement.png') }}" alt="Tampilan pilihan agama dalam lingkungan virtual MREC" width="314" height="329" decoding="async">
             </div>
             <div class="mrec-blog-frame mrec-blog-frame--group">
-                <img src="{{ asset('images/blog/blog-group.png') }}" alt="Telkom University team at an MREC event" width="446" height="252" fetchpriority="high" decoding="async">
+                <img src="{{ asset('asset/images/blog/blog-group.png') }}" alt="Telkom University team at an MREC event" width="446" height="252" fetchpriority="high" decoding="async">
             </div>
         </div>
     </div>

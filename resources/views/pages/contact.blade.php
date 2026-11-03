@@ -10,7 +10,7 @@
     <!-- Wrapper Foto LatarBelakang.png (Presisi persis W:1280px H:274px) -->
     <div class="relative w-full max-w-[1280px] h-[274px] mx-auto overflow-hidden flex items-center">
         <!-- Gambar Latar Belakang -->
-        <img src="{{ asset('images/LatarBelakang.png') }}"
+        <img src="{{ asset('asset/images/LatarBelakang.png') }}"
              alt="Latar Belakang Hero" 
              class="absolute inset-0 w-full h-full object-cover object-bottom pointer-events-none z-0">
 

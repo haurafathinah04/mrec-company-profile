@@ -25,11 +25,11 @@
 .mrec-about-project-link:focus-visible { outline: 2px solid var(--about-brand); outline-offset: 4px; }
 .mrec-about-office { width: 100%; height: 410px; object-fit: cover; object-position: 50% 39%; border-radius: 14px; box-shadow: var(--about-image-shadow); }
 /* Our Start: overlapping photo composition matching the supplied reference. */
-.mrec-about-start { position: relative; overflow: hidden; isolation: isolate; width: 100%; padding: 64px 0; background: var(--about-start) url('../images/about/our-start-background.svg') center / cover no-repeat; }
+.mrec-about-start { position: relative; overflow: hidden; isolation: isolate; width: 100%; padding: 64px 0; background: var(--about-start) url('../asset/images/about/our-start-background.svg') center / cover no-repeat; }
 .mrec-about-start .mrec-about-history { position: relative; aspect-ratio: 1050 / 460; }
 .mrec-about-launch { position: absolute; inset: 0 auto 0 0; width: 44%; min-width: 0; }
 .mrec-about-launch h2 { position: absolute; top: 0; left: 10%; width: 85%; padding: 8px 12px; background: var(--about-ribbon); color: var(--about-white); font: 700 42px/1.15 Arial,sans-serif; text-align: center; box-shadow: var(--about-shadow); }
-.mrec-about-launch::before { content: ''; position: absolute; left: 21%; top: 20%; width: 71%; height: 61%; transform: rotate(3deg); border: 1px solid var(--about-line); background: var(--about-start) url('../images/about/our-start-launch-2023-hd.jpg') center / 92% 78% no-repeat; box-shadow: var(--about-shadow); }
+.mrec-about-launch::before { content: ''; position: absolute; left: 21%; top: 20%; width: 71%; height: 61%; transform: rotate(3deg); border: 1px solid var(--about-line); background: var(--about-start) url('../asset/images/about/our-start-launch-2023-hd.jpg') center / 92% 78% no-repeat; box-shadow: var(--about-shadow); }
 .mrec-about-launch > img { position: absolute; left: 15%; top: 28.3%; display: block; width: 71%; height: 57%; object-fit: cover; padding: 20px 12px 48px; background: var(--about-start); border: 1px solid var(--about-line); box-shadow: var(--about-shadow); }
 .mrec-about-caption { position: absolute; z-index: 3; background: var(--about-heading); color: var(--about-white); font: 700 15px/1.5 Arial,sans-serif; padding: 8px 16px; text-align: left; }
 .mrec-about-launch figcaption { left: 3.5%; top: 76%; width: 60%; }

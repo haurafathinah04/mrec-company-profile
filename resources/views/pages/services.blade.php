@@ -61,7 +61,7 @@
             <!-- Foto VR.png -->
             <div class="lg:col-span-5">
                 <div class="w-full h-[280px] sm:h-[320px] rounded-2xl overflow-hidden bg-gray-100 shadow-md border border-gray-200/80">
-                    <img src="{{ asset('images/services/vr-ar-development.jpg') }}" 
+                    <img src="{{ asset('asset/images/services/vr-ar-development.jpg') }}"
                          alt="VR/AR Development" 
                          class="w-full h-full object-cover object-center" width="736" height="552" loading="lazy">
                 </div>
@@ -91,7 +91,7 @@
             <!-- Foto Gamedev.png -->
             <div class="lg:col-span-5 order-1 lg:order-2">
                 <div class="w-full h-[280px] sm:h-[320px] rounded-2xl overflow-hidden bg-gray-100 shadow-md border border-gray-200/80">
-                    <img src="{{ asset('images/services/game-development.jpg') }}" 
+                    <img src="{{ asset('asset/images/services/game-development.jpg') }}"
                          alt="Game Development" 
                          class="w-full h-full object-cover object-center" width="405" height="405" loading="lazy">
                 </div>
@@ -103,7 +103,7 @@
             <!-- Foto 3D.png -->
             <div class="lg:col-span-5">
                 <div class="w-full h-[280px] sm:h-[320px] rounded-2xl overflow-hidden bg-gray-100 shadow-md border border-gray-200/80">
-                    <img src="{{ asset('images/services/3d-design.jpg') }}" 
+                    <img src="{{ asset('asset/images/services/3d-design.jpg') }}"
                          alt="3D Design" 
                          class="w-full h-full object-cover object-center" width="661" height="1600" loading="lazy">
                 </div>
@@ -133,7 +133,7 @@
             <!-- Tangkapan layar website MREC untuk layanan Web/Mobile -->
             <div class="lg:col-span-6 order-1 lg:order-2">
                 <div class="relative w-full h-[280px] sm:h-[320px] lg:h-full lg:min-h-[320px] rounded-2xl overflow-hidden bg-gray-100 shadow-md border border-gray-200/80">
-                <img src="{{ asset('storage/images/Website.jpg') }}"
+                <img src="{{ asset('asset/images/services/Website.png') }}"
                     alt="Tampilan website MREC sebagai contoh pengembangan aplikasi web dan mobile"
                     class="absolute inset-0 block w-full h-full object-cover object-[35%_center]" width="1350" height="594" loading="lazy">
                 </div>

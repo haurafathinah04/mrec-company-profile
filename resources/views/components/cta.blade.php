@@ -7,7 +7,7 @@
             <p class="mb-7 mt-5 max-w-md text-slate-600">Let's research, experiment, and build the next experience together.</p>
             <a href="{{ url('/contact') }}" class="inline-flex rounded-lg bg-[#D21502] px-7 py-3 font-poppins text-sm font-semibold text-white transition hover:bg-[#AD1203]">Let's Collaborate →</a>
         </div>
-        <img src="{{ asset('storage/images/LogoMrecBig.png') }}" alt="MREC" class="mx-auto w-full max-w-lg object-contain">
+        <img src="{{ asset('asset/images/LogoMrecBig.png') }}" alt="MREC" class="mx-auto w-full max-w-lg object-contain">
     </div>
     <div class="absolute bottom-0 h-8 w-full bg-[#D21502]" style="clip-path:polygon(0 45%,25% 82%,50% 38%,75% 75%,100% 20%,100% 100%,0 100%)"></div>
 </section>

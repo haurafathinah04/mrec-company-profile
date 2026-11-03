@@ -4,7 +4,7 @@
 
 <!-- HERO UTAMA -->
 <section class="relative flex min-h-[594px] h-screen max-h-[760px] w-full items-center overflow-hidden bg-white pt-16 font-sora">
-    <img src="{{ asset('storage/images/LatarBelakang.png') }}"
+    <img src="{{ asset('asset/images/HeroHome.jpg') }}"
         alt="Interior futuristik Metaverse Research and Experience Center"
         class="absolute inset-0 z-0 h-full w-full object-cover object-center">
 
@@ -64,7 +64,7 @@
         </div>
 
         <div class="relative w-[574px] h-[400px] max-w-full lg:ml-[664px] lg:mr-[42px] lg:absolute rounded-3xl overflow-hidden shadow-lg border border-gray-100 shrink-0 mt-8 lg:mt-0">
-            <img src="{{ asset('storage/images/AboutFoto.png') }}"
+            <img src="{{ asset('asset/images/AboutFoto.jpeg') }}"
                 alt="About MREC Photo"
                 class="w-full h-full object-cover">
 
@@ -272,10 +272,10 @@
             <a href="{{ route('contact.index') }}" class="mrec-home-member-link">Go to website</a>
         </div>
         <div class="mrec-home-member-cards" aria-label="MREC membership cards">
-            <img src="{{ asset('images/about/Kartu_Nama_Belakang.png') }}"
+            <img src="{{ asset('asset/images/about/Kartu_Nama_Belakang.png') }}"
                  alt="Kartu MREC Irham Mulkan"
                  class="mrec-home-member-card mrec-home-member-card-back" width="340" height="215" loading="lazy">
-            <img src="{{ asset('images/about/Kartu_Nama_Depan.png') }}"
+            <img src="{{ asset('asset/images/about/Kartu_Nama_Depan.png') }}"
                  alt="Kartu kontak MREC Telkom University"
                  class="mrec-home-member-card mrec-home-member-card-front" width="340" height="215" loading="lazy">
         </div>

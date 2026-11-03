@@ -13,7 +13,7 @@
                 <p>Let's research, experiment, and build the next experience together.</p>
                 <a class="mrec-footer-collaborate" href="{{ route('contact.index') }}">Let's Collaborate <span aria-hidden="true">→</span></a>
             </div>
-            <a href="{{ route('home') }}" aria-label="MREC Home"><img class="mrec-footer-cta-logo" src="{{ asset('images/509d17f950.png') }}" alt="MREC — Metaverse Research & Experience Center" width="1605" height="732"></a>
+            <a href="{{ route('home') }}" aria-label="MREC Home"><img class="mrec-footer-cta-logo" src="{{ asset('asset/images/509d17f950.png') }}" alt="MREC — Metaverse Research & Experience Center" width="1605" height="732"></a>
         </div>
         {{-- Inline paths make the wave available on every route, without storage:link. --}}
         <svg class="mrec-footer-wave" viewBox="0 0 1162 85" preserveAspectRatio="none" aria-hidden="true" focusable="false">
@@ -24,7 +24,7 @@
     </section>
     <div class="mrec-footer-inner mrec-footer-columns">
         <div class="mrec-footer-brand">
-            <a href="{{ route('home') }}" aria-label="MREC Home"><img class="mrec-footer-brand-logo" src="{{ asset('images/509d17f950.png') }}" alt="MREC" width="1605" height="732" loading="lazy"></a>
+            <a href="{{ route('home') }}" aria-label="MREC Home"><img class="mrec-footer-brand-logo" src="{{ asset('asset/images/509d17f950.png') }}" alt="MREC" width="1605" height="732" loading="lazy"></a>
             <div class="mrec-footer-rule" aria-hidden="true"></div>
             <p>MREC (Metaverse Research and Experience Center) is a Center of Excellence at Telkom University, focusing on research and the development of metaverse and virtual reality technologies.</p>
             <div class="mrec-footer-social">
