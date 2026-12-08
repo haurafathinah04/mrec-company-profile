@@ -31,9 +31,9 @@
 <!-- ========================================= -->
 <!-- 2. LATEST STORIES (GRID BLOG) -->
 <!-- ========================================= -->
-<section class="bg-[#F7F9FB]" style="padding-top: 16px; padding-bottom: 64px;">
-    <div class="w-full max-w-[1280px] mx-auto px-[48.34px]">
-        
+<section class="bg-[#F7F9FB] pb-16 pt-4">
+    <div class="mx-auto w-full max-w-[1280px] px-5 sm:px-8 lg:px-12">
+
         @if (session('success'))
             <div class="mb-6 rounded-xl border border-green-200 bg-green-50 px-4 py-3 text-sm text-green-700 shadow-sm">
                 {{ session('success') }}
@@ -41,9 +41,9 @@
         @endif
 
         <!-- Judul & Tombol Tambah Blog (Admin) - Diberi jarak ke bawah (mt-4 / mt-6) -->
-        <div class="mb-[44px] flex flex-col sm:flex-row items-center justify-center relative mt-4 sm:mt-6">
+        <div class="relative mb-8 mt-4 flex flex-col items-center justify-center sm:mb-[44px] sm:mt-6 sm:flex-row">
             @auth
-                <div class="mt-4 sm:mt-0 sm:absolute sm:right-0">
+                <div class="mt-2 sm:absolute sm:right-0 sm:mt-0">
                     <a href="{{ route('blogs.create') }}"
                        class="inline-flex shrink-0 items-center gap-1.5 rounded-lg bg-[#D21502] px-3.5 py-2 text-[12px] font-semibold text-white shadow-sm shadow-[#D21502]/30 transition hover:bg-[#b71102]">
                         <i class="fa-solid fa-plus text-[10px]"></i>
@@ -54,34 +54,34 @@
         </div>
 
         <!-- Grid Blog -->
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 justify-items-center" style="grid-template-columns: repeat(3, 374px); column-gap: 30.67px; row-gap: 30px; justify-content: center;">
+        <div class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 lg:gap-[30px]">
 
             @forelse($blogs as $blog)
-            
+
             @auth
                 <!-- TAMPILAN ADMIN -->
-                <article class="w-[374px] h-[354px] bg-white rounded-3xl border-2 border-gray-300 overflow-hidden shadow-[0_20px_50px_rgba(0,0,0,0.12),0_4px_12px_rgba(0,0,0,0.08)] flex flex-col relative">
-                    <div class="w-full h-[225px] bg-gray-100 overflow-hidden shrink-0 mb-[17px]">
-                        <img src="{{ asset('storage/' . $blog->url) }}" alt="{{ $blog->judul }}" class="w-full h-full object-cover">
+                <article class="relative mx-auto flex h-[354px] w-full max-w-[374px] flex-col overflow-hidden rounded-3xl border-2 border-gray-300 bg-white shadow-[0_20px_50px_rgba(0,0,0,0.12),0_4px_12px_rgba(0,0,0,0.08)]">
+                    <div class="mb-[17px] h-[225px] w-full shrink-0 overflow-hidden bg-gray-100">
+                        <img src="{{ asset('storage/' . $blog->url) }}" alt="{{ $blog->judul }}" class="h-full w-full object-cover">
                     </div>
-                    <div class="w-[372px] bg-white px-4 flex flex-col justify-between shrink-0 mx-auto pb-3">
+                    <div class="flex w-full flex-1 flex-col justify-between bg-white px-4 pb-3">
                         <div>
-                            <div class="flex items-center justify-between text-[12px] font-poppins font-semibold text-[#D21502] uppercase tracking-wider mb-1">
+                            <div class="mb-1 flex items-center justify-between font-poppins text-[12px] font-semibold uppercase tracking-wider text-[#D21502]">
                                 <span>BLOG</span>
                                 <span>{{ $blog->created_at->format('d M Y') }}</span>
                             </div>
-                            <h2 class="font-poppins font-semibold text-[18px] text-gray-900 leading-snug line-clamp-1">
+                            <h2 class="line-clamp-1 font-poppins text-[18px] font-semibold leading-snug text-gray-900">
                                 {{ $blog->judul }}
                             </h2>
                         </div>
-                        <div class="flex items-center justify-end gap-2 pt-2 border-t border-gray-100 mt-2">
-                            <a href="{{ route('blogs.edit', $blog) }}" class="inline-flex items-center gap-1 bg-amber-500 hover:bg-amber-600 text-white text-[11px] font-semibold px-2.5 py-1 rounded-md transition">
+                        <div class="mt-2 flex items-center justify-end gap-2 border-t border-gray-100 pt-2">
+                            <a href="{{ route('blogs.edit', $blog) }}" class="inline-flex items-center gap-1 rounded-md bg-amber-500 px-2.5 py-1 text-[11px] font-semibold text-white transition hover:bg-amber-600">
                                 <i class="fa-solid fa-pen-to-square"></i> Edit
                             </a>
                             <form action="{{ route('blogs.destroy', $blog) }}" method="POST" onsubmit="return confirm('Yakin ingin menghapus blog ini?');">
                                 @csrf
                                 @method('DELETE')
-                                <button type="submit" class="inline-flex items-center gap-1 bg-red-600 hover:bg-red-700 text-white text-[11px] font-semibold px-2.5 py-1 rounded-md transition">
+                                <button type="submit" class="inline-flex items-center gap-1 rounded-md bg-red-600 px-2.5 py-1 text-[11px] font-semibold text-white transition hover:bg-red-700">
                                     <i class="fa-solid fa-trash"></i> Hapus
                                 </button>
                             </form>
@@ -90,35 +90,35 @@
                 </article>
             @else
                 <!-- TAMPILAN USER / GUEST -->
-                <article class="w-[374px] h-[354px] bg-white rounded-3xl border-2 border-gray-300 overflow-hidden shadow-[0_20px_50px_rgba(0,0,0,0.12),0_4px_12px_rgba(0,0,0,0.08)] hover:shadow-[0_25px_60px_rgba(0,0,0,0.18),0_6px_16px_rgba(0,0,0,0.1)] hover:-translate-y-1 transition-all duration-300 flex flex-col relative group">
-                    <div class="absolute inset-0 w-full h-full bg-gray-100 overflow-hidden z-10">
-                        <img src="{{ asset('storage/' . $blog->url) }}" alt="{{ $blog->judul }}" class="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-110">
+                <article class="group relative mx-auto flex h-[354px] w-full max-w-[374px] flex-col justify-end overflow-hidden rounded-3xl border-2 border-gray-300 bg-white shadow-[0_20px_50px_rgba(0,0,0,0.12),0_4px_12px_rgba(0,0,0,0.08)] transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_25px_60px_rgba(0,0,0,0.18),0_6px_16px_rgba(0,0,0,0.1)]">
+                    <div class="absolute inset-0 z-10 h-full w-full overflow-hidden bg-gray-100">
+                        <img src="{{ asset('storage/' . $blog->url) }}" alt="{{ $blog->judul }}" class="h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-110">
                     </div>
-                    <div class="w-[372px] h-[112px] bg-white px-4 pt-3 flex flex-col justify-between shrink-0 mx-auto pb-3 mt-[242px] relative z-20 transition-transform duration-500 ease-out group-hover:translate-y-[112px]">
+                    <div class="relative z-20 flex h-[112px] w-full shrink-0 flex-col justify-between bg-white px-4 pb-3 pt-3 transition-transform duration-500 ease-out group-hover:translate-y-[112px]">
                         <div>
-                            <div class="flex items-center justify-between text-[12px] font-poppins font-semibold text-[#D21502] uppercase tracking-wider mb-1">
+                            <div class="mb-1 flex items-center justify-between font-poppins text-[12px] font-semibold uppercase tracking-wider text-[#D21502]">
                                 <span>BLOG</span>
                                 <span>{{ $blog->created_at->format('d M Y') }}</span>
                             </div>
-                            <h2 class="font-poppins font-semibold text-[18px] text-gray-900 leading-snug line-clamp-1">
+                            <h2 class="line-clamp-1 font-poppins text-[18px] font-semibold leading-snug text-gray-900">
                                 {{ $blog->judul }}
                             </h2>
                         </div>
                     </div>
-                    <div class="absolute inset-0 bg-[#384354]/75 translate-y-full group-hover:translate-y-0 transition-transform duration-300 ease-in-out p-6 flex flex-col justify-between z-30">
-                        <div class="transform -translate-y-4 group-hover:translate-y-0 transition-transform duration-300 ease-in-out">
-                            <span class="font-poppins font-semibold text-[12px] text-[#D21502] tracking-wider uppercase block mb-1">
+                    <div class="absolute inset-0 z-30 flex translate-y-full flex-col justify-between bg-[#384354]/75 p-6 transition-transform duration-300 ease-in-out group-focus-within:translate-y-0 group-hover:translate-y-0">
+                        <div class="-translate-y-4 transform transition-transform duration-300 ease-in-out group-focus-within:translate-y-0 group-hover:translate-y-0">
+                            <span class="mb-1 block font-poppins text-[12px] font-semibold uppercase tracking-wider text-[#D21502]">
                                 BLOG • {{ $blog->created_at->format('d M Y') }}
                             </span>
-                            <h3 class="font-poppins font-bold text-[20px] text-white leading-snug mb-2 line-clamp-2">
+                            <h3 class="mb-2 line-clamp-2 font-poppins text-[18px] font-bold leading-snug text-white sm:text-[20px]">
                                 {{ $blog->judul }}
                             </h3>
-                            <p class="font-hanken text-gray-200 text-[13px] leading-relaxed line-clamp-3">
+                            <p class="line-clamp-3 font-hanken text-[13px] leading-relaxed text-gray-200">
                                 {{ $blog->highlight ?? $blog->deskripsi }}
                             </p>
                         </div>
                         <div class="flex justify-center">
-                            <a href="{{ route('blogs.show', $blog->id) }}" class="w-[324px] h-[46px] rounded-full border-2 border-white text-white font-poppins font-semibold text-[14px] inline-flex items-center justify-center gap-2 transition-all duration-200 hover:bg-white hover:text-[#384354]">
+                            <a href="{{ route('blogs.show', $blog->id) }}" class="inline-flex h-[46px] w-full max-w-[324px] items-center justify-center gap-2 rounded-full border-2 border-white font-poppins text-[14px] font-semibold text-white transition-all duration-200 hover:bg-white hover:text-[#384354]">
                                 Read more <i class="fa-solid fa-arrow-right text-[12px]"></i>
                             </a>
                         </div>

@@ -6,23 +6,23 @@
 <!-- ========================================= -->
 <!-- 1. HERO SECTION CONTACT (Rapat dengan Navbar Fixed) -->
 <!-- ========================================= -->
-<section class="relative w-full overflow-hidden pt-14 sm:pt-16 bg-[#FBFBFC]" style="padding-bottom: 24px;">
-    <!-- Wrapper Foto LatarBelakang.png (Presisi persis W:1280px H:274px) -->
-    <div class="relative w-full max-w-[1280px] h-[274px] mx-auto overflow-hidden flex items-center">
+<section class="relative w-full overflow-hidden bg-[#FBFBFC] pb-6 pt-14 sm:pt-16">
+    <!-- Wrapper Foto LatarBelakang.png -->
+    <div class="relative mx-auto flex min-h-[220px] w-full max-w-[1280px] items-center overflow-hidden px-5 py-10 sm:h-[274px] sm:px-8 lg:px-[68px]">
         <!-- Gambar Latar Belakang -->
         <img src="{{ asset('asset/images/LatarBelakang.png') }}"
-             alt="Latar Belakang Hero" 
-             class="absolute inset-0 w-full h-full object-cover object-bottom pointer-events-none z-0">
+             alt="Latar Belakang Hero"
+             class="pointer-events-none absolute inset-0 z-0 h-full w-full object-cover object-bottom">
 
         <!-- Teks & Judul Hero -->
-        <div class="relative z-20 left-[24px] lg:left-[68px] text-left">
-            <p class="font-poppins text-xs font-bold uppercase tracking-[0.28em] text-[#D21502] mb-1">
+        <div class="relative z-20 max-w-[600px] text-left">
+            <p class="mb-1 font-poppins text-xs font-bold uppercase tracking-[0.28em] text-[#D21502]">
                 GET IN TOUCH
             </p>
-            <h1 class="font-sora font-bold text-[48px] sm:text-[64px] text-[#D21502] leading-none mb-2">
+            <h1 class="mb-2 font-sora text-3xl font-bold leading-none text-[#D21502] sm:text-5xl lg:text-[64px]">
                 Contact Us
             </h1>
-            <p class="font-hanken font-normal text-[16px] text-gray-600 leading-relaxed max-w-[600px]">
+            <p class="font-hanken text-[15px] font-normal leading-relaxed text-gray-600 sm:text-[16px]">
                 Feel free to reach out. We’re always open to consultation and collaboration.
             </p>
         </div>
@@ -32,135 +32,135 @@
 <!-- ========================================= -->
 <!-- 2. MAIN CONTENT SECTION -->
 <!-- ========================================= -->
-<section class="bg-[#FBFBFC] py-12">
-    <div class="w-full max-w-[1280px] mx-auto px-6 flex flex-col items-center">
+<section class="bg-[#FBFBFC] py-8 sm:py-12">
+    <div class="mx-auto flex w-full max-w-[1280px] flex-col items-center px-5 sm:px-6">
 
-        <!-- 3 Cards Informasi Kontak (W:352px H:200px + Border Tipis 1px) -->
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-[24px] mb-12 justify-center">
-            
+        <!-- 3 Cards Informasi Kontak -->
+        <div class="mb-10 grid w-full max-w-[1104px] grid-cols-1 gap-4 sm:mb-12 sm:grid-cols-3 sm:gap-6">
+
             <!-- Card 1: WhatsApp -->
-            <a href="https://wa.me/628111434331" target="_blank" rel="noreferrer" 
-               class="w-[352px] h-[200px] bg-white rounded-2xl border border-gray-300 p-6 flex flex-col items-center justify-center text-center shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 group">
-                <div class="w-[32px] h-[32px] text-gray-800 text-[32px] flex items-center justify-center mb-3 group-hover:text-[#D21502] transition">
+            <a href="https://wa.me/628111434331" target="_blank" rel="noreferrer"
+               class="group flex min-h-[160px] w-full flex-col items-center justify-center rounded-2xl border border-gray-300 bg-white p-5 text-center shadow-sm transition-all duration-300 hover:-translate-y-1.5 hover:shadow-xl sm:h-[200px] sm:p-6">
+                <div class="mb-3 flex h-8 w-8 items-center justify-center text-[32px] text-gray-800 transition group-hover:text-[#D21502]">
                     <i class="fa-brands fa-whatsapp"></i>
                 </div>
-                <h3 class="font-poppins font-semibold text-[20px] text-gray-900 mb-1">WhatsApp</h3>
-                <p class="font-hanken font-normal text-[16px] text-gray-600">(+62) 811-1434-331</p>
+                <h3 class="mb-1 font-poppins text-[18px] font-semibold text-gray-900 sm:text-[20px]">WhatsApp</h3>
+                <p class="font-hanken text-[15px] font-normal text-gray-600 sm:text-[16px]">(+62) 811-1434-331</p>
             </a>
 
             <!-- Card 2: E-Mail -->
-            <a href="mailto:mrec.telu@gmail.com" 
-               class="w-[352px] h-[200px] bg-white rounded-2xl border border-gray-300 p-6 flex flex-col items-center justify-center text-center shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 group">
-                <div class="w-[32px] h-[32px] text-gray-800 text-[32px] flex items-center justify-center mb-3 group-hover:text-[#D21502] transition">
+            <a href="mailto:mrec.telu@gmail.com"
+               class="group flex min-h-[160px] w-full flex-col items-center justify-center rounded-2xl border border-gray-300 bg-white p-5 text-center shadow-sm transition-all duration-300 hover:-translate-y-1.5 hover:shadow-xl sm:h-[200px] sm:p-6">
+                <div class="mb-3 flex h-8 w-8 items-center justify-center text-[32px] text-gray-800 transition group-hover:text-[#D21502]">
                     <i class="fa-regular fa-envelope"></i>
                 </div>
-                <h3 class="font-poppins font-semibold text-[20px] text-gray-900 mb-1">E-Mail</h3>
-                <p class="font-hanken font-normal text-[16px] text-gray-600">mrec.telu@gmail.com</p>
+                <h3 class="mb-1 font-poppins text-[18px] font-semibold text-gray-900 sm:text-[20px]">E-Mail</h3>
+                <p class="break-all font-hanken text-[15px] font-normal text-gray-600 sm:break-normal sm:text-[16px]">mrec.telu@gmail.com</p>
             </a>
 
             <!-- Card 3: Instagram -->
-            <a href="https://instagram.com/mrec.telu" target="_blank" rel="noreferrer" 
-               class="w-[352px] h-[200px] bg-white rounded-2xl border border-gray-300 p-6 flex flex-col items-center justify-center text-center shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 group">
-                <div class="w-[32px] h-[32px] text-gray-800 text-[32px] flex items-center justify-center mb-3 group-hover:text-[#D21502] transition">
+            <a href="https://instagram.com/mrec.telu" target="_blank" rel="noreferrer"
+               class="group flex min-h-[160px] w-full flex-col items-center justify-center rounded-2xl border border-gray-300 bg-white p-5 text-center shadow-sm transition-all duration-300 hover:-translate-y-1.5 hover:shadow-xl sm:h-[200px] sm:p-6">
+                <div class="mb-3 flex h-8 w-8 items-center justify-center text-[32px] text-gray-800 transition group-hover:text-[#D21502]">
                     <i class="fa-brands fa-instagram"></i>
                 </div>
-                <h3 class="font-poppins font-semibold text-[20px] text-gray-900 mb-1">Instagram</h3>
-                <p class="font-hanken font-normal text-[16px] text-gray-600">@mrec.telu</p>
+                <h3 class="mb-1 font-poppins text-[18px] font-semibold text-gray-900 sm:text-[20px]">Instagram</h3>
+                <p class="font-hanken text-[15px] font-normal text-gray-600 sm:text-[16px]">@mrec.telu</p>
             </a>
 
         </div>
 
         <!-- Grid Layout Bawah: Kiri (Map & Visit Us) | Kanan (Business Hours & Form) -->
-        <div class="w-full max-w-[1120px] grid grid-cols-1 lg:grid-cols-2 gap-12 items-start justify-items-center">
-            
-            <!-- Kolom Kiri: Google Maps (512x512, Tanpa Line) & Visit Us -->
-            <div class="flex flex-col space-y-6 w-[512px] max-w-full">
+        <div class="grid w-full max-w-[1120px] grid-cols-1 items-start justify-items-center gap-8 sm:gap-12 lg:grid-cols-2">
+
+            <!-- Kolom Kiri: Google Maps & Visit Us -->
+            <div class="flex w-full max-w-[512px] flex-col space-y-6">
                 <!-- Map Box Tanpa Border -->
-                <div class="w-[512px] h-[512px] max-w-full bg-gray-200 rounded-2xl overflow-hidden border-0 shadow-sm shrink-0">
-                    <iframe title="Lokasi MREC Telkom University" width="100%" height="100%" style="border:0;" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                <div class="aspect-square max-h-[360px] w-full overflow-hidden rounded-2xl border-0 bg-gray-200 shadow-sm sm:max-h-[460px] lg:h-[512px] lg:max-h-none">
+                    <iframe title="Lokasi MREC Telkom University" class="h-full w-full border-0" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
                         src="https://www.google.com/maps?q=GSG%20Telkom%20University%2C%20Jl.%20Telekomunikasi%20No.1%2C%20Bandung&output=embed">
                     </iframe>
                 </div>
 
                 <!-- Visit Us (Di bawah Maps) -->
                 <div>
-                    <h2 class="font-sora font-bold text-[24px] text-[#D21502] mb-2">Visit Us</h2>
-                    <p class="font-hanken font-normal text-[15px] text-gray-600 leading-relaxed mb-4">
+                    <h2 class="mb-2 font-sora text-xl font-bold text-[#D21502] sm:text-[24px]">Visit Us</h2>
+                    <p class="mb-4 font-hanken text-[15px] font-normal leading-relaxed text-gray-600">
                         GSG, Jl. Telekomunikasi No.1 Lt. 2, Sukapura, Dayeuhkolot, Bandung Regency, West Java 40257, Indonesia
                     </p>
-                    <a href="https://www.google.com/maps?q=GSG+Telkom+University,+Jl.+Telekomunikasi+No.1,+Bandung" 
-                       target="_blank" rel="noopener" 
-                       class="inline-flex items-center gap-2 bg-[#D21502] hover:bg-[#b01101] text-white font-poppins font-semibold text-[13px] px-5 py-2.5 rounded-lg transition shadow-sm">
+                    <a href="https://www.google.com/maps?q=GSG+Telkom+University,+Jl.+Telekomunikasi+No.1,+Bandung"
+                       target="_blank" rel="noopener"
+                       class="inline-flex items-center gap-2 rounded-lg bg-[#D21502] px-5 py-2.5 font-poppins text-[13px] font-semibold text-white shadow-sm transition hover:bg-[#b01101]">
                         Lihat Peta &rarr;
                     </a>
                 </div>
             </div>
 
-            <!-- Kolom Kanan: Business Hours di atas Form Box (W:580px H:400px, Border Tipis 1px) -->
-            <div class="flex flex-col space-y-6 w-[580px] max-w-full">
-                
+            <!-- Kolom Kanan: Business Hours di atas Form Box -->
+            <div class="flex w-full max-w-[580px] flex-col space-y-6">
+
                 <!-- Business Hours (Di atas Form) -->
                 <div>
-                    <h2 class="font-sora font-bold text-[22px] text-[#D21502] mb-1">Business Hours</h2>
-                    <p class="font-hanken font-normal text-[15px] text-gray-600 leading-snug">
+                    <h2 class="mb-1 font-sora text-xl font-bold text-[#D21502] sm:text-[22px]">Business Hours</h2>
+                    <p class="font-hanken text-[15px] font-normal leading-snug text-gray-600">
                         Monday - Friday<br>
                         10:00 AM - 17:00 PM
                     </p>
                 </div>
 
-                <!-- Form Box Card (W:580px H:400px dengan Border Tipis 1px) -->
-                <div class="w-[580px] h-[400px] max-w-full bg-white rounded-2xl border border-gray-300 p-6 shadow-sm flex flex-col justify-between shrink-0">
+                <!-- Form Box Card -->
+                <div class="flex min-h-[400px] w-full flex-col justify-between rounded-2xl border border-gray-300 bg-white p-5 shadow-sm sm:p-6">
                     <div>
-                        <h3 class="font-sora font-bold text-[22px] text-[#D21502] mb-1">
+                        <h3 class="mb-1 font-sora text-xl font-bold text-[#D21502] sm:text-[22px]">
                             Send Us a Message
                         </h3>
-                        <p class="font-hanken font-normal text-[13px] text-gray-500 mb-4">
+                        <p class="mb-4 font-hanken text-[13px] font-normal text-gray-500">
                             Fill out the form below and we'll get back to you as soon as possible.
                         </p>
 
                         @if (session('status'))
-                            <div class="p-2.5 mb-3 text-xs text-green-800 bg-green-50 border border-green-200 rounded-lg">
+                            <div class="mb-3 rounded-lg border border-green-200 bg-green-50 p-2.5 text-xs text-green-800">
                                 {{ session('status') }}
                             </div>
                         @endif
                     </div>
 
-                    <form method="POST" action="{{ route('contact.store') }}" class="space-y-3 flex-1 flex flex-col justify-between">
+                    <form method="POST" action="{{ route('contact.store') }}" class="flex flex-1 flex-col justify-between space-y-3">
                         @csrf
-                        
+
                         <!-- Row 1: Name & Email Sampingan -->
-                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        <div class="grid grid-cols-1 gap-3 sm:grid-cols-2">
                             <div>
-                                <input type="text" name="name" value="{{ old('name') }}" placeholder="Your Name" required 
-                                    class="w-full px-3.5 py-2 text-xs font-hanken bg-white border border-gray-300 rounded-lg focus:outline-none focus:border-[#D21502] transition" />
-                                @error('name') <p class="text-[10px] text-red-500 mt-0.5">{{ $message }}</p> @enderror
+                                <input type="text" name="name" value="{{ old('name') }}" placeholder="Your Name" required
+                                    class="w-full rounded-lg border border-gray-300 bg-white px-3.5 py-2 font-hanken text-xs transition focus:border-[#D21502] focus:outline-none" />
+                                @error('name') <p class="mt-0.5 text-[10px] text-red-500">{{ $message }}</p> @enderror
                             </div>
 
                             <div>
-                                <input type="email" name="email" value="{{ old('email') }}" placeholder="E-mail Address" required 
-                                    class="w-full px-3.5 py-2 text-xs font-hanken bg-white border border-gray-300 rounded-lg focus:outline-none focus:border-[#D21502] transition" />
-                                @error('email') <p class="text-[10px] text-red-500 mt-0.5">{{ $message }}</p> @enderror
+                                <input type="email" name="email" value="{{ old('email') }}" placeholder="E-mail Address" required
+                                    class="w-full rounded-lg border border-gray-300 bg-white px-3.5 py-2 font-hanken text-xs transition focus:border-[#D21502] focus:outline-none" />
+                                @error('email') <p class="mt-0.5 text-[10px] text-red-500">{{ $message }}</p> @enderror
                             </div>
                         </div>
 
                         <!-- Subject -->
                         <div>
-                            <input type="text" name="subject" value="{{ old('subject') }}" placeholder="Subject" required 
-                                class="w-full px-3.5 py-2 text-xs font-hanken bg-white border border-gray-300 rounded-lg focus:outline-none focus:border-[#D21502] transition" />
-                            @error('subject') <p class="text-[10px] text-red-500 mt-0.5">{{ $message }}</p> @enderror
+                            <input type="text" name="subject" value="{{ old('subject') }}" placeholder="Subject" required
+                                class="w-full rounded-lg border border-gray-300 bg-white px-3.5 py-2 font-hanken text-xs transition focus:border-[#D21502] focus:outline-none" />
+                            @error('subject') <p class="mt-0.5 text-[10px] text-red-500">{{ $message }}</p> @enderror
                         </div>
 
                         <!-- Message textarea -->
                         <div>
-                            <textarea name="message" placeholder="Your Message" rows="3" required 
-                                class="w-full px-3.5 py-2 text-xs font-hanken bg-white border border-gray-300 rounded-lg focus:outline-none focus:border-[#D21502] transition resize-none">{{ old('message') }}</textarea>
-                            @error('message') <p class="text-[10px] text-red-500 mt-0.5">{{ $message }}</p> @enderror
+                            <textarea name="message" placeholder="Your Message" rows="3" required
+                                class="w-full resize-none rounded-lg border border-gray-300 bg-white px-3.5 py-2 font-hanken text-xs transition focus:border-[#D21502] focus:outline-none">{{ old('message') }}</textarea>
+                            @error('message') <p class="mt-0.5 text-[10px] text-red-500">{{ $message }}</p> @enderror
                         </div>
 
                         <!-- Submit Button -->
                         <div>
-                            <button type="submit" 
-                                class="px-5 py-2.5 bg-[#D21502] hover:bg-[#b01101] text-white font-poppins font-semibold text-xs rounded-lg transition shadow-sm">
+                            <button type="submit"
+                                class="w-full rounded-lg bg-[#D21502] px-5 py-2.5 font-poppins text-xs font-semibold text-white shadow-sm transition hover:bg-[#b01101] sm:w-auto">
                                 Send Message
                             </button>
                         </div>

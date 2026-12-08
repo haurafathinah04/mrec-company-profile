@@ -6,55 +6,35 @@
 <!-- SweetAlert2 CDN untuk Pop-up Cantik -->
 <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
 
-<!-- CSS Custom Animasi Floating Card ID & Chevron Rotate -->
-<style>
-    @keyframes floatCard {
-        0%, 100% { transform: translateY(0px); }
-        50% { transform: translateY(-12px); }
-    }
-    .animate-float-card {
-        animation: floatCard 4s ease-in-out infinite;
-    }
-    .accordion-arrow {
-        transition: transform 0.3s ease;
-    }
-    .accordion-content.hidden {
-        display: none;
-    }
-    .member-card-transition {
-        transition: all 0.4s ease-in-out;
-    }
-</style>
-
 <!-- ========================================= -->
 <!-- 1. HERO SECTION (ACTIVE MEMBERS) -->
 <!-- ========================================= -->
-<section class="min-h-[calc(100vh-80px)] flex flex-col justify-center items-center bg-[#FBFBFC] text-center px-4 pt-52 pb-32">
-    <div class="max-w-4xl mx-auto flex flex-col items-center">
+<section class="flex min-h-[55vh] flex-col items-center justify-center bg-[#FBFBFC] px-5 pb-14 pt-28 text-center sm:px-8 sm:pb-20 sm:pt-36 lg:min-h-[calc(100vh-80px)] lg:pb-32 lg:pt-52">
+    <div class="mx-auto flex w-full max-w-4xl flex-col items-center">
         <!-- Judul Hero -->
-        <h1 class="font-sora font-bold text-[60px] sm:text-[72px] md:text-[80px] text-[#D21502] leading-none tracking-tight">
+        <h1 class="font-sora text-4xl font-bold leading-none tracking-tight text-[#D21502] sm:text-6xl md:text-[80px]">
             Active Members
         </h1>
-        
+
         <!-- Garis Pemisah -->
-        <div class="w-[600px] max-w-full h-[1px] bg-[#D21502] my-0 mt-[28px] mb-[28px]"></div>
-        
+        <div class="my-6 h-px w-full max-w-[600px] bg-[#D21502] sm:my-7"></div>
+
         <!-- Subtitle Teks 2 Baris -->
-        <p class="font-hanken font-normal text-[16px] sm:text-[18px] text-gray-600 max-w-2xl mx-auto leading-relaxed">
+        <p class="mx-auto max-w-2xl font-hanken text-[15px] font-normal leading-relaxed text-gray-600 sm:text-[18px]">
             Meet the multidisciplinary team of visionaries, developers, and designers driving the future of spatial computing and the metaverse at MREC.
         </p>
 
         <!-- FITUR ADMIN -->
         @auth
-        <div class="mt-5 mb-10 flex items-center justify-center gap-5 w-full">
-            <a href="{{ route('admin.members.create') }}" 
-               class="px-8 h-10 min-w-[130px] bg-[#D21502] hover:bg-[#b01101] text-white font-poppins font-semibold text-xs sm:text-sm rounded-xl transition-all shadow-sm flex items-center justify-center gap-2 shrink-0">
+        <div class="mb-6 mt-5 flex w-full flex-wrap items-center justify-center gap-3 sm:mb-10 sm:gap-5">
+            <a href="{{ route('admin.members.create') }}"
+               class="flex h-10 min-w-[120px] shrink-0 items-center justify-center gap-2 rounded-xl bg-[#D21502] px-5 font-poppins text-xs font-semibold text-white shadow-sm transition-all hover:bg-[#b01101] sm:min-w-[130px] sm:px-8 sm:text-sm">
                 <i class="fa-solid fa-plus text-xs"></i>
                 <span>Tambah</span>
             </a>
 
-            <a href="{{ route('admin.members.index') }}" 
-               class="px-8 h-10 min-w-[130px] bg-gray-800 hover:bg-black text-white font-poppins font-semibold text-xs sm:text-sm rounded-xl transition-all shadow-sm flex items-center justify-center gap-2 shrink-0">
+            <a href="{{ route('admin.members.index') }}"
+               class="flex h-10 min-w-[120px] shrink-0 items-center justify-center gap-2 rounded-xl bg-gray-800 px-5 font-poppins text-xs font-semibold text-white shadow-sm transition-all hover:bg-black sm:min-w-[130px] sm:px-8 sm:text-sm">
                 <i class="fa-solid fa-pen-to-square text-xs"></i>
                 <span>Edit</span>
             </a>
@@ -66,33 +46,33 @@
 <!-- ========================================= -->
 <!-- 2. MAIN MEMBERS LIST SECTION (ACCORDION) -->
 <!-- ========================================= -->
-<section class="pb-16 bg-[#FBFBFC]">
-    <div class="max-w-[1280px] mx-auto px-6 space-y-8">
+<section class="bg-[#FBFBFC] pb-16">
+    <div class="mx-auto max-w-[1280px] space-y-8 px-4 sm:px-6">
 
         <!-- A. LEADER SECTION -->
         <div class="border-b border-gray-200 pb-6">
-            <button onclick="toggleAccordion('leader-content', 'leader-arrow')" 
-                    class="w-full flex items-center justify-between gap-3 mb-2 text-left focus:outline-none group">
+            <button onclick="toggleAccordion('leader-content', 'leader-arrow')"
+                    class="group mb-2 flex w-full items-center justify-between gap-3 text-left focus:outline-none">
                 <div class="flex items-center gap-3">
-                    <i class="fa-solid fa-crown text-[#D21502] text-xl"></i>
-                    <h2 class="font-poppins font-semibold text-[24px] text-gray-900 group-hover:text-[#D21502] transition-colors">Leader</h2>
+                    <i class="fa-solid fa-crown text-lg text-[#D21502] sm:text-xl"></i>
+                    <h2 class="font-poppins text-lg font-semibold text-gray-900 transition-colors group-hover:text-[#D21502] sm:text-2xl">Leader</h2>
                 </div>
-                <i id="leader-arrow" class="fa-solid fa-chevron-down accordion-arrow text-gray-500 text-lg"></i>
+                <i id="leader-arrow" class="fa-solid fa-chevron-down text-lg text-gray-500 transition-transform duration-300"></i>
             </button>
-            <div class="w-full h-[1px] bg-gradient-to-r from-gray-300 via-gray-200 to-transparent mb-6"></div>
+            <div class="mb-6 h-px w-full bg-gradient-to-r from-gray-300 via-gray-200 to-transparent"></div>
 
-            <div id="leader-content" class="accordion-content">
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div id="leader-content">
+                <div class="grid grid-cols-1 gap-5 sm:grid-cols-2 sm:gap-8">
                     @forelse($leaders ?? [] as $leader)
-                        <div class="w-[583px] h-[271.59px] max-w-full bg-white rounded-2xl border border-gray-200 p-6 shadow-sm flex flex-col items-center justify-center text-center shrink-0">
-                            <img src="{{ asset('storage/' . $leader->image) }}" 
-                                 alt="{{ $leader->name }}" 
-                                 class="w-[150px] h-[150px] rounded-full object-cover mb-4 shrink-0 border border-gray-100">
-                            <h3 class="font-poppins font-semibold text-[20px] text-gray-900 leading-snug">{{ $leader->name }}</h3>
-                            <p class="font-poppins font-semibold text-[16px] text-[#D21502] mt-[8px]">{{ $leader->role }}</p>
+                        <div class="flex min-h-[220px] w-full flex-col items-center justify-center rounded-2xl border border-gray-200 bg-white p-5 text-center shadow-sm sm:min-h-[260px] sm:p-6">
+                            <img src="{{ asset('storage/' . $leader->image) }}"
+                                 alt="{{ $leader->name }}"
+                                 class="mb-4 h-28 w-28 shrink-0 rounded-full border border-gray-100 object-cover sm:h-[150px] sm:w-[150px]">
+                            <h3 class="font-poppins text-lg font-semibold leading-snug text-gray-900 sm:text-[20px]">{{ $leader->name }}</h3>
+                            <p class="mt-2 font-poppins text-sm font-semibold text-[#D21502] sm:text-[16px]">{{ $leader->role }}</p>
                         </div>
                     @empty
-                        <div class="col-span-full py-8 text-center text-gray-400 font-hanken text-sm bg-white rounded-2xl border border-dashed border-gray-200">
+                        <div class="col-span-full rounded-2xl border border-dashed border-gray-200 bg-white py-8 text-center font-hanken text-sm text-gray-400">
                             Belum ada data Leader yang ditambahkan.
                         </div>
                     @endforelse
@@ -102,28 +82,28 @@
 
         <!-- B. PROJECT MANAGEMENT SECTION -->
         <div class="border-b border-gray-200 pb-6">
-            <button onclick="toggleAccordion('pm-content', 'pm-arrow')" 
-                    class="w-full flex items-center justify-between gap-3 mb-2 text-left focus:outline-none group">
+            <button onclick="toggleAccordion('pm-content', 'pm-arrow')"
+                    class="group mb-2 flex w-full items-center justify-between gap-3 text-left focus:outline-none">
                 <div class="flex items-center gap-3">
-                    <i class="fa-solid fa-list-check text-[#D21502] text-xl"></i>
-                    <h2 class="font-poppins font-semibold text-[24px] text-gray-900 group-hover:text-[#D21502] transition-colors">Project Management</h2>
+                    <i class="fa-solid fa-list-check text-lg text-[#D21502] sm:text-xl"></i>
+                    <h2 class="font-poppins text-lg font-semibold text-gray-900 transition-colors group-hover:text-[#D21502] sm:text-2xl">Project Management</h2>
                 </div>
-                <i id="pm-arrow" class="fa-solid fa-chevron-down accordion-arrow text-gray-500 text-lg"></i>
+                <i id="pm-arrow" class="fa-solid fa-chevron-down text-lg text-gray-500 transition-transform duration-300"></i>
             </button>
-            <div class="w-full h-[1px] bg-gradient-to-r from-gray-300 via-gray-200 to-transparent mb-6"></div>
+            <div class="mb-6 h-px w-full bg-gradient-to-r from-gray-300 via-gray-200 to-transparent"></div>
 
-            <div id="pm-content" class="accordion-content">
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div id="pm-content">
+                <div class="grid grid-cols-1 gap-5 sm:grid-cols-2 sm:gap-8">
                     @forelse($projectManagers ?? [] as $pm)
-                        <div class="w-[583px] h-[271.59px] max-w-full bg-white rounded-2xl border border-gray-200 p-6 shadow-sm flex flex-col items-center justify-center text-center shrink-0">
-                            <img src="{{ asset('storage/' . $pm->image) }}" 
-                                 alt="{{ $pm->name }}" 
-                                 class="w-[150px] h-[150px] rounded-full object-cover mb-4 shrink-0 border border-gray-100">
-                            <h3 class="font-poppins font-semibold text-[20px] text-gray-900 leading-snug">{{ $pm->name }}</h3>
-                            <p class="font-poppins font-semibold text-[16px] text-[#D21502] mt-[8px]">{{ $pm->role }}</p>
+                        <div class="flex min-h-[220px] w-full flex-col items-center justify-center rounded-2xl border border-gray-200 bg-white p-5 text-center shadow-sm sm:min-h-[260px] sm:p-6">
+                            <img src="{{ asset('storage/' . $pm->image) }}"
+                                 alt="{{ $pm->name }}"
+                                 class="mb-4 h-28 w-28 shrink-0 rounded-full border border-gray-100 object-cover sm:h-[150px] sm:w-[150px]">
+                            <h3 class="font-poppins text-lg font-semibold leading-snug text-gray-900 sm:text-[20px]">{{ $pm->name }}</h3>
+                            <p class="mt-2 font-poppins text-sm font-semibold text-[#D21502] sm:text-[16px]">{{ $pm->role }}</p>
                         </div>
                     @empty
-                        <div class="col-span-full py-8 text-center text-gray-400 font-hanken text-sm bg-white rounded-2xl border border-dashed border-gray-200">
+                        <div class="col-span-full rounded-2xl border border-dashed border-gray-200 bg-white py-8 text-center font-hanken text-sm text-gray-400">
                             Belum ada data Project Manager yang ditambahkan.
                         </div>
                     @endforelse
@@ -133,30 +113,30 @@
 
         <!-- C. LECTURERS SECTION -->
         <div class="border-b border-gray-200 pb-6">
-            <button onclick="toggleAccordion('lecturer-content', 'lecturer-arrow')" 
-                    class="w-full flex items-center justify-between gap-3 mb-2 text-left focus:outline-none group">
+            <button onclick="toggleAccordion('lecturer-content', 'lecturer-arrow')"
+                    class="group mb-2 flex w-full items-center justify-between gap-3 text-left focus:outline-none">
                 <div class="flex items-center gap-3">
-                    <i class="fa-solid fa-chalkboard-user text-[#D21502] text-xl"></i>
-                    <h2 class="font-poppins font-semibold text-[24px] text-gray-900 group-hover:text-[#D21502] transition-colors">Lecturers</h2>
+                    <i class="fa-solid fa-chalkboard-user text-lg text-[#D21502] sm:text-xl"></i>
+                    <h2 class="font-poppins text-lg font-semibold text-gray-900 transition-colors group-hover:text-[#D21502] sm:text-2xl">Lecturers</h2>
                 </div>
-                <i id="lecturer-arrow" class="fa-solid fa-chevron-down accordion-arrow text-gray-500 text-lg"></i>
+                <i id="lecturer-arrow" class="fa-solid fa-chevron-down text-lg text-gray-500 transition-transform duration-300"></i>
             </button>
-            <div class="w-full h-[1px] bg-gradient-to-r from-gray-300 via-gray-200 to-transparent mb-6"></div>
+            <div class="mb-6 h-px w-full bg-gradient-to-r from-gray-300 via-gray-200 to-transparent"></div>
 
-            <div id="lecturer-content" class="accordion-content">
-                <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+            <div id="lecturer-content">
+                <div class="grid grid-cols-1 gap-4 sm:gap-6 lg:grid-cols-2">
                     @forelse($lecturers ?? [] as $lecturer)
-                        <div class="w-[588px] h-[88px] max-w-full bg-white rounded-2xl border border-gray-200 px-5 flex items-center gap-4 shadow-sm shrink-0">
-                            <img src="{{ asset('storage/' . $lecturer->image) }}" 
-                                 alt="{{ $lecturer->name }}" 
-                                 class="w-12 h-12 rounded-full object-cover shrink-0 border border-gray-200">
-                            <div class="overflow-hidden">
-                                <h3 class="font-poppins font-semibold text-[16px] text-gray-900 leading-tight truncate">{{ $lecturer->name }}</h3>
-                                <p class="font-poppins font-semibold text-[14px] text-[#D21502] mt-[4px] truncate">{{ $lecturer->role ?? $lecturer->department }}</p>
+                        <div class="flex min-h-[80px] w-full items-center gap-4 rounded-2xl border border-gray-200 bg-white px-4 py-3 shadow-sm sm:px-5">
+                            <img src="{{ asset('storage/' . $lecturer->image) }}"
+                                 alt="{{ $lecturer->name }}"
+                                 class="h-12 w-12 shrink-0 rounded-full border border-gray-200 object-cover">
+                            <div class="min-w-0 flex-1 overflow-hidden">
+                                <h3 class="truncate font-poppins text-[15px] font-semibold leading-tight text-gray-900 sm:text-[16px]">{{ $lecturer->name }}</h3>
+                                <p class="mt-1 truncate font-poppins text-[13px] font-semibold text-[#D21502] sm:text-[14px]">{{ $lecturer->role ?? $lecturer->department }}</p>
                             </div>
                         </div>
                     @empty
-                        <div class="col-span-full py-8 text-center text-gray-400 font-hanken text-sm bg-white rounded-2xl border border-dashed border-gray-200">
+                        <div class="col-span-full rounded-2xl border border-dashed border-gray-200 bg-white py-8 text-center font-hanken text-sm text-gray-400">
                             Belum ada data Lecturer yang ditambahkan.
                         </div>
                     @endforelse
@@ -166,34 +146,34 @@
 
         <!-- D. DEVELOPMENT & ENGINEERING SECTION -->
         <div class="border-b border-gray-200 pb-6">
-            <button onclick="toggleAccordion('dev-content', 'dev-arrow')" 
-                    class="w-full flex items-center justify-between gap-3 mb-2 text-left focus:outline-none group">
+            <button onclick="toggleAccordion('dev-content', 'dev-arrow')"
+                    class="group mb-2 flex w-full items-center justify-between gap-3 text-left focus:outline-none">
                 <div class="flex items-center gap-3">
-                    <i class="fa-solid fa-code text-[#D21502] text-xl"></i>
-                    <h2 class="font-poppins font-semibold text-[24px] text-gray-900 group-hover:text-[#D21502] transition-colors">Development & Engineering</h2>
+                    <i class="fa-solid fa-code text-lg text-[#D21502] sm:text-xl"></i>
+                    <h2 class="font-poppins text-lg font-semibold text-gray-900 transition-colors group-hover:text-[#D21502] sm:text-2xl">Development & Engineering</h2>
                 </div>
-                <i id="dev-arrow" class="fa-solid fa-chevron-down accordion-arrow text-gray-500 text-lg"></i>
+                <i id="dev-arrow" class="fa-solid fa-chevron-down text-lg text-gray-500 transition-transform duration-300"></i>
             </button>
-            <div class="w-full h-[1px] bg-gradient-to-r from-gray-300 via-gray-200 to-transparent mb-6"></div>
+            <div class="mb-6 h-px w-full bg-gradient-to-r from-gray-300 via-gray-200 to-transparent"></div>
 
-            <div id="dev-content" class="accordion-content">
-                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div id="dev-content">
+                <div class="grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-6 lg:grid-cols-3">
                     @forelse($developers ?? [] as $dev)
-                        <div id="member-card-{{ $dev->id }}" class="member-card-transition relative group w-[384px] h-[120px] max-w-full bg-white rounded-2xl border border-gray-200 px-5 flex items-center gap-4 shadow-sm shrink-0 overflow-hidden">
-                            <img src="{{ asset('storage/' . $dev->image) }}" 
-                                 alt="{{ $dev->name }}" 
-                                 class="w-[80px] h-[80px] rounded-full object-cover shrink-0 border border-gray-100">
-                            <div class="overflow-hidden">
-                                <h3 class="font-poppins font-semibold text-[16px] text-gray-900 leading-tight truncate">{{ $dev->name }}</h3>
-                                <p class="font-poppins font-semibold text-[14px] text-[#D21502] mt-[4px] truncate">{{ $dev->role }}</p>
+                        <div id="member-card-{{ $dev->id }}" class="group relative flex min-h-[104px] w-full items-center gap-4 overflow-hidden rounded-2xl border border-gray-200 bg-white px-4 py-3 shadow-sm transition-all duration-300 ease-in-out sm:min-h-[120px] sm:px-5">
+                            <img src="{{ asset('storage/' . $dev->image) }}"
+                                 alt="{{ $dev->name }}"
+                                 class="h-16 w-16 shrink-0 rounded-full border border-gray-100 object-cover sm:h-20 sm:w-20">
+                            <div class="min-w-0 flex-1 overflow-hidden">
+                                <h3 class="truncate font-poppins text-[15px] font-semibold leading-tight text-gray-900 sm:text-[16px]">{{ $dev->name }}</h3>
+                                <p class="mt-1 truncate font-poppins text-[13px] font-semibold text-[#D21502] sm:text-[14px]">{{ $dev->role }}</p>
                             </div>
 
                             <!-- OVERLAY HOVER ADMIN (AJAX FETCH) -->
                             @auth
-                            <div class="absolute inset-0 bg-black/60 backdrop-blur-[2px] opacity-0 group-hover:opacity-100 transition-all duration-300 flex items-center justify-center p-2 z-10">
-                                <button type="button" 
+                            <div class="absolute inset-0 z-10 flex items-center justify-center bg-black/60 p-2 opacity-0 backdrop-blur-[2px] transition-all duration-300 group-focus-within:opacity-100 group-hover:opacity-100">
+                                <button type="button"
                                         onclick="moveToAlumniAjax({{ $dev->id }}, '{{ addslashes($dev->name) }}')"
-                                        class="px-4 h-9 bg-amber-500 hover:bg-amber-600 text-white font-poppins font-semibold text-xs rounded-xl shadow-md transition-all flex items-center gap-2 transform translate-y-2 group-hover:translate-y-0">
+                                        class="flex h-9 translate-y-2 transform items-center gap-2 rounded-xl bg-amber-500 px-4 font-poppins text-xs font-semibold text-white shadow-md transition-all hover:bg-amber-600 group-focus-within:translate-y-0 group-hover:translate-y-0">
                                     <i class="fa-solid fa-user-graduate"></i>
                                     <span>Move to Alumni</span>
                                 </button>
@@ -201,7 +181,7 @@
                             @endauth
                         </div>
                     @empty
-                        <div class="col-span-full py-8 text-center text-gray-400 font-hanken text-sm bg-white rounded-2xl border border-dashed border-gray-200">
+                        <div class="col-span-full rounded-2xl border border-dashed border-gray-200 bg-white py-8 text-center font-hanken text-sm text-gray-400">
                             Belum ada data Developer yang ditambahkan.
                         </div>
                     @endforelse
@@ -211,34 +191,34 @@
 
         <!-- E. DESIGN & GENERALIST SECTION -->
         <div class="border-b border-gray-200 pb-6">
-            <button onclick="toggleAccordion('design-content', 'design-arrow')" 
-                    class="w-full flex items-center justify-between gap-3 mb-2 text-left focus:outline-none group">
+            <button onclick="toggleAccordion('design-content', 'design-arrow')"
+                    class="group mb-2 flex w-full items-center justify-between gap-3 text-left focus:outline-none">
                 <div class="flex items-center gap-3">
-                    <i class="fa-solid fa-palette text-[#D21502] text-xl"></i>
-                    <h2 class="font-poppins font-semibold text-[24px] text-gray-900 group-hover:text-[#D21502] transition-colors">Design & Generalist</h2>
+                    <i class="fa-solid fa-palette text-lg text-[#D21502] sm:text-xl"></i>
+                    <h2 class="font-poppins text-lg font-semibold text-gray-900 transition-colors group-hover:text-[#D21502] sm:text-2xl">Design & Generalist</h2>
                 </div>
-                <i id="design-arrow" class="fa-solid fa-chevron-down accordion-arrow text-gray-500 text-lg"></i>
+                <i id="design-arrow" class="fa-solid fa-chevron-down text-lg text-gray-500 transition-transform duration-300"></i>
             </button>
-            <div class="w-full h-[1px] bg-gradient-to-r from-gray-300 via-gray-200 to-transparent mb-6"></div>
+            <div class="mb-6 h-px w-full bg-gradient-to-r from-gray-300 via-gray-200 to-transparent"></div>
 
-            <div id="design-content" class="accordion-content">
-                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div id="design-content">
+                <div class="grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-6 lg:grid-cols-3">
                     @forelse($designers ?? [] as $des)
-                        <div id="member-card-{{ $des->id }}" class="member-card-transition relative group w-[384px] h-[120px] max-w-full bg-white rounded-2xl border border-gray-200 px-5 flex items-center gap-4 shadow-sm shrink-0 overflow-hidden">
-                            <img src="{{ asset('storage/' . $des->image) }}" 
-                                 alt="{{ $des->name }}" 
-                                 class="w-[80px] h-[80px] rounded-full object-cover shrink-0 border border-gray-100">
-                            <div class="overflow-hidden">
-                                <h3 class="font-poppins font-semibold text-[16px] text-gray-900 leading-tight truncate">{{ $des->name }}</h3>
-                                <p class="font-poppins font-semibold text-[14px] text-[#D21502] mt-[4px] truncate">{{ $des->role }}</p>
+                        <div id="member-card-{{ $des->id }}" class="group relative flex min-h-[104px] w-full items-center gap-4 overflow-hidden rounded-2xl border border-gray-200 bg-white px-4 py-3 shadow-sm transition-all duration-300 ease-in-out sm:min-h-[120px] sm:px-5">
+                            <img src="{{ asset('storage/' . $des->image) }}"
+                                 alt="{{ $des->name }}"
+                                 class="h-16 w-16 shrink-0 rounded-full border border-gray-100 object-cover sm:h-20 sm:w-20">
+                            <div class="min-w-0 flex-1 overflow-hidden">
+                                <h3 class="truncate font-poppins text-[15px] font-semibold leading-tight text-gray-900 sm:text-[16px]">{{ $des->name }}</h3>
+                                <p class="mt-1 truncate font-poppins text-[13px] font-semibold text-[#D21502] sm:text-[14px]">{{ $des->role }}</p>
                             </div>
 
                             <!-- OVERLAY HOVER ADMIN (AJAX FETCH) -->
                             @auth
-                            <div class="absolute inset-0 bg-black/60 backdrop-blur-[2px] opacity-0 group-hover:opacity-100 transition-all duration-300 flex items-center justify-center p-2 z-10">
-                                <button type="button" 
+                            <div class="absolute inset-0 z-10 flex items-center justify-center bg-black/60 p-2 opacity-0 backdrop-blur-[2px] transition-all duration-300 group-focus-within:opacity-100 group-hover:opacity-100">
+                                <button type="button"
                                         onclick="moveToAlumniAjax({{ $des->id }}, '{{ addslashes($des->name) }}')"
-                                        class="px-4 h-9 bg-amber-500 hover:bg-amber-600 text-white font-poppins font-semibold text-xs rounded-xl shadow-md transition-all flex items-center gap-2 transform translate-y-2 group-hover:translate-y-0">
+                                        class="flex h-9 translate-y-2 transform items-center gap-2 rounded-xl bg-amber-500 px-4 font-poppins text-xs font-semibold text-white shadow-md transition-all hover:bg-amber-600 group-focus-within:translate-y-0 group-hover:translate-y-0">
                                     <i class="fa-solid fa-user-graduate"></i>
                                     <span>Move to Alumni</span>
                                 </button>
@@ -246,7 +226,7 @@
                             @endauth
                         </div>
                     @empty
-                        <div class="col-span-full py-8 text-center text-gray-400 font-hanken text-sm bg-white rounded-2xl border border-dashed border-gray-200">
+                        <div class="col-span-full rounded-2xl border border-dashed border-gray-200 bg-white py-8 text-center font-hanken text-sm text-gray-400">
                             Belum ada data Designer yang ditambahkan.
                         </div>
                     @endforelse
@@ -256,28 +236,28 @@
 
         <!-- F. ALUMNI SECTION -->
         <div class="border-b border-gray-200 pb-6">
-            <button onclick="toggleAccordion('alumni-content', 'alumni-arrow')" 
-                    class="w-full flex items-center justify-between gap-3 mb-2 text-left focus:outline-none group">
+            <button onclick="toggleAccordion('alumni-content', 'alumni-arrow')"
+                    class="group mb-2 flex w-full items-center justify-between gap-3 text-left focus:outline-none">
                 <div class="flex items-center gap-3">
-                    <i class="fa-solid fa-user-graduate text-[#D21502] text-xl"></i>
-                    <h2 class="font-poppins font-semibold text-[24px] text-gray-900 group-hover:text-[#D21502] transition-colors">Alumni</h2>
+                    <i class="fa-solid fa-user-graduate text-lg text-[#D21502] sm:text-xl"></i>
+                    <h2 class="font-poppins text-lg font-semibold text-gray-900 transition-colors group-hover:text-[#D21502] sm:text-2xl">Alumni</h2>
                 </div>
-                <i id="alumni-arrow" class="fa-solid fa-chevron-down accordion-arrow text-gray-500 text-lg"></i>
+                <i id="alumni-arrow" class="fa-solid fa-chevron-down text-lg text-gray-500 transition-transform duration-300"></i>
             </button>
-            <div class="w-full h-[1px] bg-gradient-to-r from-gray-300 via-gray-200 to-transparent mb-6"></div>
+            <div class="mb-6 h-px w-full bg-gradient-to-r from-gray-300 via-gray-200 to-transparent"></div>
 
-            <div id="alumni-content" class="accordion-content">
-                <div class="bg-white p-8 rounded-2xl border border-gray-200 shadow-sm">
-                    <div id="alumni-grid" class="grid grid-cols-1 md:grid-cols-3 gap-y-4 gap-x-8">
+            <div id="alumni-content">
+                <div class="rounded-2xl border border-gray-200 bg-white p-5 shadow-sm sm:p-8">
+                    <div id="alumni-grid" class="grid grid-cols-1 gap-x-6 gap-y-3 sm:grid-cols-2 md:grid-cols-3 md:gap-x-8 md:gap-y-4">
                         @forelse($alumnis ?? [] as $alumni)
-                            <div class="flex items-center gap-3">
-                                <span class="w-2 h-2 rounded-full bg-[#D21502] shrink-0"></span>
-                                <span class="font-poppins font-semibold text-[20px] text-gray-800 leading-snug truncate">
-                                    {{ is_object($alumni) ? $alumni->name :$alumni }}
+                            <div class="flex min-w-0 items-center gap-3">
+                                <span class="h-2 w-2 shrink-0 rounded-full bg-[#D21502]"></span>
+                                <span class="truncate font-poppins text-base font-semibold leading-snug text-gray-800 sm:text-lg lg:text-[20px]">
+                                    {{ is_object($alumni) ? $alumni->name : $alumni }}
                                 </span>
                             </div>
                         @empty
-                            <div id="alumni-empty-msg" class="col-span-full py-4 text-center text-gray-400 font-hanken text-sm">
+                            <div id="alumni-empty-msg" class="col-span-full py-4 text-center font-hanken text-sm text-gray-400">
                                 Belum ada data Alumni yang ditambahkan.
                             </div>
                         @endforelse
@@ -292,29 +272,29 @@
 <!-- ========================================= -->
 <!-- 3. MEMBER OF MREC? CARD SECTION -->
 <!-- ========================================= -->
-<section class="pb-20 bg-[#FBFBFC]">
-    <div class="max-w-[1280px] mx-auto px-6">
-        <div class="w-full bg-[#FFF5F5] rounded-3xl border border-gray-200 shadow-sm relative overflow-hidden flex flex-col lg:flex-row items-center justify-between min-h-[460px]">
-            <div class="px-6 sm:px-12 lg:px-16 py-10 z-10 flex flex-col items-start max-w-[580px]">
-                <h2 class="font-poppins font-semibold text-[36px] sm:text-[48px] text-[#D21502] leading-tight">
+<section class="bg-[#FBFBFC] pb-16 sm:pb-20">
+    <div class="mx-auto max-w-[1280px] px-4 sm:px-6">
+        <div class="relative flex flex-col items-center justify-between overflow-hidden rounded-3xl border border-gray-200 bg-[#FFF5F5] shadow-sm lg:min-h-[460px] lg:flex-row">
+            <div class="z-10 flex max-w-[580px] flex-col items-start px-6 py-8 sm:px-12 sm:py-10 lg:px-16">
+                <h2 class="font-poppins text-2xl font-semibold leading-tight text-[#D21502] sm:text-4xl lg:text-[48px]">
                     Member of MREC?
                 </h2>
 
-                <p class="font-hanken font-normal text-[16px] text-gray-700 mt-2 sm:mt-3 ml-1 flex items-center gap-2">
+                <p class="ml-1 mt-2 flex items-center gap-2 font-hanken text-[15px] font-normal text-gray-700 sm:mt-3 sm:text-[16px]">
                     <span>Scan ID Card Here</span>
                     <i class="fa-solid fa-arrow-down text-[#D21502]"></i>
                 </p>
 
-                <a href="https://wa.me/628111434331" target="_blank" 
-                   class="mt-4 sm:mt-5 px-5 h-[44px] bg-[#D21502] hover:bg-[#b01101] text-white font-poppins font-semibold text-[14px] rounded-lg transition-all shadow-sm flex items-center justify-center gap-2.5 shrink-0">
+                <a href="https://wa.me/628111434331" target="_blank"
+                   class="mt-4 flex h-[44px] w-full shrink-0 items-center justify-center gap-2.5 rounded-lg bg-[#D21502] px-5 font-poppins text-[14px] font-semibold text-white shadow-sm transition-all hover:bg-[#b01101] sm:mt-5 sm:w-auto">
                     <span>Go to Website</span>
                     <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
                 </a>
             </div>
 
-            <div class="w-full lg:w-1/2 px-6 sm:px-12 lg:pl-0 lg:pr-16 pb-10 lg:py-6 z-10 flex justify-center lg:justify-end">
+            <div class="z-10 flex w-full justify-center px-6 pb-8 sm:px-12 sm:pb-10 lg:w-1/2 lg:justify-end lg:py-6 lg:pl-0 lg:pr-16">
                 <img src="{{ asset('asset/images/about/Kartu_Nama_Depan.png') }}" alt="Kartu kontak MREC Telkom University"
-                     class="block w-full max-w-[340px] lg:max-w-[400px] h-auto object-contain animate-float-card" width="340" height="215" loading="lazy">
+                     class="block h-auto w-full max-w-[280px] animate-float-card object-contain sm:max-w-[340px] lg:max-w-[400px]" width="340" height="215" loading="lazy">
             </div>
         </div>
     </div>
@@ -330,13 +310,9 @@
     function toggleAccordion(contentId, arrowId) {
         const content = document.getElementById(contentId);
         const arrow = document.getElementById(arrowId);
-        
+
         content.classList.toggle('hidden');
-        if (content.classList.contains('hidden')) {
-            arrow.style.transform = 'rotate(0deg)';
-        } else {
-            arrow.style.transform = 'rotate(180deg)';
-        }
+        arrow.classList.toggle('rotate-180', !content.classList.contains('hidden'));
     }
 
     function moveToAlumniAjax(memberId, memberName) {
@@ -373,11 +349,10 @@
                 .then(data => {
                     const cardElement = document.getElementById(`member-card-${memberId}`);
                     if (cardElement) {
-                        cardElement.style.opacity = '0';
-                        cardElement.style.transform = 'scale(0.9)';
+                        cardElement.classList.add('opacity-0', 'scale-90');
                         setTimeout(() => {
                             cardElement.remove();
-                        }, 400);
+                        }, 300);
                     }
 
                     const alumniGrid = document.getElementById('alumni-grid');
@@ -387,10 +362,10 @@
                     }
 
                     const newAlumniItem = document.createElement('div');
-                    newAlumniItem.className = 'flex items-center gap-3 animate-fade-in';
+                    newAlumniItem.className = 'flex min-w-0 items-center gap-3';
                     newAlumniItem.innerHTML = `
-                        <span class="w-2 h-2 rounded-full bg-[#D21502] shrink-0"></span>
-                        <span class="font-poppins font-semibold text-[20px] text-gray-800 leading-snug truncate">
+                        <span class="h-2 w-2 shrink-0 rounded-full bg-[#D21502]"></span>
+                        <span class="truncate font-poppins text-base font-semibold leading-snug text-gray-800 sm:text-lg lg:text-[20px]">
                             ${memberName}
                         </span>
                     `;

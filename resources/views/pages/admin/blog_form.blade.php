@@ -5,15 +5,15 @@
 @section('title', $isEdit ? 'MREC - Edit Blog' : 'MREC - Add Blog')
 
 @section('content')
-<section class="relative min-h-screen overflow-hidden bg-[#f5f6f8] px-5 pb-20 pt-32 sm:px-8 lg:px-12">
+<section class="relative min-h-screen overflow-hidden bg-[#f5f6f8] px-4 pb-16 pt-24 sm:px-8 sm:pb-20 sm:pt-32 lg:px-12">
     <div class="pointer-events-none absolute -right-24 top-28 h-72 w-72 rounded-full border-[28px] border-[#D21502]/10 sm:h-96 sm:w-96"></div>
     <div class="pointer-events-none absolute -bottom-24 -left-24 h-80 w-80 rounded-full border border-[#2D3748]/10"></div>
 
     <div class="relative mx-auto max-w-6xl">
-        <div class="mb-8 flex flex-col justify-between gap-5 sm:flex-row sm:items-end">
+        <div class="mb-6 flex flex-col justify-between gap-4 sm:mb-8 sm:flex-row sm:items-end sm:gap-5">
             <div>
                 <p class="font-poppins text-xs font-semibold uppercase tracking-[0.28em] text-[#D21502]">Blog management</p>
-                <h1 class="mt-3 font-sora text-3xl font-bold leading-tight text-[#1f2937] sm:text-4xl">{{ $isEdit ? 'Edit blog' : 'Add a new blog' }}</h1>
+                <h1 class="mt-2 font-sora text-2xl font-bold leading-tight text-[#1f2937] sm:mt-3 sm:text-4xl">{{ $isEdit ? 'Edit blog' : 'Add a new blog' }}</h1>
             </div>
             <a href="{{ route('blog') }}" class="inline-flex items-center gap-2 self-start text-sm font-semibold text-[#2D3748] transition hover:text-[#D21502] sm:self-auto">
                 <i class="fa-solid fa-arrow-left text-xs"></i>
@@ -21,7 +21,7 @@
             </a>
         </div>
 
-        <div class="grid overflow-hidden rounded-[2rem] bg-white shadow-[0_24px_70px_rgba(45,55,72,0.12)] lg:grid-cols-[0.72fr_1.28fr]">
+        <div class="grid overflow-hidden rounded-2xl bg-white shadow-[0_24px_70px_rgba(45,55,72,0.12)] sm:rounded-[2rem] lg:grid-cols-[0.72fr_1.28fr]">
             <div class="relative hidden min-h-[560px] overflow-hidden bg-[#2D3748] p-10 text-white lg:flex lg:flex-col lg:justify-between lg:p-12">
                 <div class="absolute -right-28 -top-28 h-80 w-80 rounded-full border-[34px] border-white/10"></div>
                 <div class="absolute -bottom-20 -left-20 h-64 w-64 rounded-full border border-[#D21502]/50"></div>
@@ -41,7 +41,7 @@
                 </div>
             </div>
 
-            <form action="{{ $isEdit ? route('blogs.update', $blog) : route('blogs.store') }}" method="POST" enctype="multipart/form-data" class="p-7 sm:p-10 lg:p-14">
+            <form action="{{ $isEdit ? route('blogs.update', $blog) : route('blogs.store') }}" method="POST" enctype="multipart/form-data" class="p-5 sm:p-10 lg:p-14">
                 @csrf
                 @if ($isEdit)
                     @method('PUT')

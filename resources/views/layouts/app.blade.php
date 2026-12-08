@@ -21,7 +21,7 @@
     <link rel="stylesheet" href="{{ asset('css/mrec-footer.css') }}">
     <link rel="stylesheet" href="{{ asset('css/mrec-hero.css') }}">
 
-    <!-- Config Font Custom CDN -->
+    <!-- Config Font & Animation Custom CDN -->
     <script>
         tailwind.config = {
             theme: {
@@ -30,22 +30,25 @@
                         sora: ['Sora', 'sans-serif'],
                         hanken: ['"Hanken Grotesk"', 'sans-serif'],
                         poppins: ['Poppins', 'sans-serif'],
+                    },
+                    keyframes: {
+                        bounceSlow: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-8px)' },
+                        },
+                        floatCard: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-12px)' },
+                        }
+                    },
+                    animation: {
+                        'bounce-slow': 'bounceSlow 3s ease-in-out infinite',
+                        'float-card': 'floatCard 4s ease-in-out infinite',
                     }
                 }
             }
         }
     </script>
-
-    <!-- Custom CSS Floating Card -->
-    <style>
-        @keyframes bounceSlow {
-            0%, 100% { transform: translateY(0); }
-            50% { transform: translateY(-8px); }
-        }
-        .animate-bounce-slow {
-            animation: bounceSlow 3s ease-in-out infinite;
-        }
-    </style>
 </head>
 <body class="bg-white text-gray-800 antialiased font-hanken overflow-x-hidden">
 
@@ -55,26 +58,25 @@
         @yield('content')
     </main>
 
-    <!-- FLOATING CARD ID (Draggable & Diberi jarak aman dikit dari garis tepi) -->
-    <div id="draggableCard" 
-         class="fixed bottom-3 right-3 z-50 touch-none select-none cursor-grab active:cursor-grabbing">
-        <div class="flex flex-col items-center bg-transparent p-0 border-0 shadow-none">
-            
-            <!-- Gambar Kartu (Lebar 380px, digeser ke kiri agar center, jarak bawah rapat mb-1) -->
-            <div class="relative mb-1 pointer-events-none -translate-x-12" style="width: 380px;">
+    <!-- FLOATING CARD ID (Draggable & Responsif <= 700px) -->
+    <div id="draggableCard"
+         class="fixed bottom-3 right-3 z-50 touch-none select-none cursor-grab active:cursor-grabbing max-[700px]:bottom-2.5 max-[700px]:right-2.5">
+        <div class="flex flex-col items-center">
+
+            <!-- Gambar Kartu (380px di desktop, mengecil interaktif di layar <= 700px) -->
+            <div class="pointer-events-none relative mb-1 w-[380px] -translate-x-12 max-[700px]:w-[clamp(150px,42vw,260px)] max-[700px]:-translate-x-[12%]">
                 <img src="{{ asset('asset/images/card.png') }}"
-                     alt="MREC Card Flow" 
-                     class="w-full h-full object-contain animate-bounce-slow drop-shadow-2xl">
+                     alt="MREC Card Flow"
+                     class="h-full w-full animate-bounce-slow object-contain drop-shadow-2xl">
             </div>
 
             <!-- Tombol Scan ID Card -->
-            <a href="https://mrec-web-ar.vercel.app/" 
-               target="_blank" 
-               rel="noopener noreferrer" 
-               style="width: 210px;"
-               class="inline-flex items-center justify-center gap-2 px-4 py-2 bg-[#D21502] hover:bg-[#b01101] text-white font-poppins font-semibold text-xs rounded-xl transition-all shadow-xl active:scale-95">
+            <a href="https://mrec-web-ar.vercel.app/"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="inline-flex w-[210px] items-center justify-center gap-2 rounded-xl bg-[#D21502] px-4 py-2 font-poppins text-xs font-semibold text-white shadow-xl transition-all hover:bg-[#b01101] active:scale-95 max-[700px]:w-[clamp(130px,34vw,180px)] max-[700px]:gap-1.5 max-[700px]:px-3 max-[700px]:py-1.5 max-[700px]:text-[clamp(10px,2.6vw,12px)]">
                 <span>Scan ID Card Here</span>
-                <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                <i class="fa-solid fa-arrow-up-right-from-square text-[10px] max-[700px]:text-[9px]"></i>
             </a>
         </div>
     </div>

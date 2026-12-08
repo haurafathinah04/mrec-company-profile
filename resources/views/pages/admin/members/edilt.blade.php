@@ -3,13 +3,13 @@
 @section('title', 'Edit Member - MREC')
 
 @section('content')
-<div class="min-h-screen bg-[#FBFBFC] pt-28 pb-16">
-    <div class="max-w-2xl mx-auto px-6">
-        
-        <div class="bg-white rounded-2xl border border-gray-200 shadow-sm p-8">
-            <div class="mb-8 border-b border-gray-100 pb-4">
-                <h1 class="font-poppins font-semibold text-2xl text-gray-900">Edit Member</h1>
-                <p class="font-hanken text-sm text-gray-500 mt-1">Perbarui data anggota tim MREC.</p>
+<div class="min-h-screen bg-[#FBFBFC] pb-16 pt-24 sm:pt-28">
+    <div class="mx-auto max-w-2xl px-4 sm:px-6">
+
+        <div class="rounded-2xl border border-gray-200 bg-white p-5 shadow-sm sm:p-8">
+            <div class="mb-6 border-b border-gray-100 pb-4 sm:mb-8">
+                <h1 class="font-poppins text-xl font-semibold text-gray-900 sm:text-2xl">Edit Member</h1>
+                <p class="mt-1 font-hanken text-sm text-gray-500">Perbarui data anggota tim MREC.</p>
             </div>
 
             <form action="{{ route('admin.members.update', $member->id) }}" method="POST" enctype="multipart/form-data" class="space-y-6">
@@ -65,13 +65,13 @@
                            class="w-full text-sm text-gray-500 file:mr-4 file:py-2.5 file:px-4 file:rounded-xl file:border-0 file:text-sm file:font-poppins file:font-semibold file:bg-[#FFF5F5] file:text-[#D21502] hover:file:bg-[#fee2e2] cursor-pointer transition-all border border-gray-300 rounded-xl p-1">
                 </div>
 
-                <div class="flex items-center justify-end gap-3 pt-4 border-t border-gray-100">
-                    <a href="{{ route('admin.members.index') }}" 
-                       class="px-5 h-11 inline-flex items-center justify-center font-poppins font-medium text-sm text-gray-600 bg-gray-100 hover:bg-gray-200 rounded-xl transition-all">
+                <div class="flex flex-col-reverse gap-3 border-t border-gray-100 pt-4 sm:flex-row sm:items-center sm:justify-end">
+                    <a href="{{ route('admin.members.index') }}"
+                       class="inline-flex h-11 w-full items-center justify-center rounded-xl bg-gray-100 px-5 font-poppins text-sm font-medium text-gray-600 transition-all hover:bg-gray-200 sm:w-auto">
                         Batal
                     </a>
-                    <button type="submit" 
-                            class="px-6 h-11 inline-flex items-center justify-center font-poppins font-semibold text-sm text-white bg-[#D21502] hover:bg-[#b01101] rounded-xl shadow-sm transition-all">
+                    <button type="submit"
+                            class="inline-flex h-11 w-full items-center justify-center rounded-xl bg-[#D21502] px-6 font-poppins text-sm font-semibold text-white shadow-sm transition-all hover:bg-[#b01101] sm:w-auto">
                         Simpan Perubahan
                     </button>
                 </div>

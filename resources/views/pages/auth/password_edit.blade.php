@@ -4,28 +4,28 @@
 
 @section('content')
 
-    <div class="relative overflow-hidden bg-[#f5f6f8] px-5 pb-20 pt-32 sm:px-8 lg:px-12">
+    <div class="relative overflow-hidden bg-[#f5f6f8] px-4 pb-16 pt-24 sm:px-8 sm:pb-20 sm:pt-32 lg:px-12">
         <div class="pointer-events-none absolute -right-24 top-24 h-72 w-72 rounded-full border-[28px] border-[#D21502]/10 sm:h-96 sm:w-96"></div>
         <div class="pointer-events-none absolute -bottom-32 -left-20 h-72 w-72 rounded-full bg-[#2D3748]/5"></div>
 
-        <div class="relative mx-auto grid max-w-6xl overflow-hidden rounded-[2rem] bg-white shadow-[0_24px_70px_rgba(45,55,72,0.14)] lg:grid-cols-[0.9fr_1.1fr]">
-            <div class="relative flex min-h-[560px] flex-col justify-between overflow-hidden bg-[#2D3748] p-8 text-white sm:p-12 lg:p-14">
+        <div class="relative mx-auto grid max-w-6xl overflow-hidden rounded-2xl bg-white shadow-[0_24px_70px_rgba(45,55,72,0.14)] sm:rounded-[2rem] lg:grid-cols-[0.9fr_1.1fr]">
+            <div class="relative flex min-h-[240px] flex-col justify-between overflow-hidden bg-[#2D3748] p-6 text-white sm:min-h-[340px] sm:p-10 lg:min-h-[560px] lg:p-14">
                 <div class="absolute -right-24 -top-24 h-72 w-72 rounded-full border-[34px] border-white/10"></div>
                 <div class="absolute -bottom-20 -left-20 h-60 w-60 rounded-full border border-[#D21502]/50"></div>
 
                 <div class="relative">
-                    <p class="mt-16 max-w-sm font-poppins text-xs font-semibold uppercase tracking-[0.28em] text-[#ff8b7f]">Account settings</p>
-                    <h1 class="mt-5 max-w-md font-sora text-4xl font-bold leading-tight sm:text-5xl">Keep your account secure.</h1>
-                    <p class="mt-6 max-w-sm text-base leading-7 text-white/70">Perbarui password secara berkala untuk menjaga akses ke ruang kerja MREC tetap aman.</p>
+                    <p class="mt-4 max-w-sm font-poppins text-xs font-semibold uppercase tracking-[0.28em] text-[#ff8b7f] lg:mt-16">Account settings</p>
+                    <h1 class="mt-4 max-w-md font-sora text-2xl font-bold leading-tight sm:mt-5 sm:text-4xl lg:text-5xl">Keep your account secure.</h1>
+                    <p class="mt-4 max-w-sm text-sm leading-6 text-white/70 sm:mt-6 sm:text-base sm:leading-7">Perbarui password secara berkala untuk menjaga akses ke ruang kerja MREC tetap aman.</p>
                 </div>
 
-                <div class="relative mt-12 flex items-center gap-3 text-sm text-white/60">
+                <div class="relative mt-8 flex items-center gap-3 text-sm text-white/60 lg:mt-12">
                     <span class="h-px w-10 bg-[#D21502]"></span>
                     <span>Telkom University</span>
                 </div>
             </div>
 
-            <div class="p-8 sm:p-12 lg:p-16">
+            <div class="p-6 sm:p-12 lg:p-16">
                 <div class="mx-auto max-w-md">
                     <p class="font-poppins text-sm font-semibold uppercase tracking-[0.2em] text-[#D21502]">Security</p>
                     <h2 class="mt-3 font-sora text-3xl font-bold text-[#1f2937] sm:text-4xl">Ubah password</h2>

@@ -6,18 +6,18 @@
 <!-- SweetAlert2 CDN -->
 <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
 
-<div class="min-h-screen bg-[#FBFBFC] pt-28 pb-16">
-    <div class="max-w-[1280px] mx-auto px-6">
-        
+<div class="min-h-screen bg-[#FBFBFC] pb-16 pt-24 sm:pt-28">
+    <div class="mx-auto max-w-[1280px] px-4 sm:px-6">
+
         <!-- Header Halaman Admin -->
-        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-8 bg-white p-6 rounded-2xl border border-gray-200 shadow-sm">
+        <div class="mb-6 flex flex-col gap-4 rounded-2xl border border-gray-200 bg-white p-5 shadow-sm sm:mb-8 sm:flex-row sm:items-center sm:justify-between sm:p-6">
             <div>
-                <h1 class="font-poppins font-semibold text-2xl text-gray-900">Kelola Anggota MREC</h1>
-                <p class="font-hanken text-sm text-gray-500 mt-1">Daftar seluruh anggota MREC yang terdaftar di sistem.</p>
+                <h1 class="font-poppins text-xl font-semibold text-gray-900 sm:text-2xl">Kelola Anggota MREC</h1>
+                <p class="mt-1 font-hanken text-sm text-gray-500">Daftar seluruh anggota MREC yang terdaftar di sistem.</p>
             </div>
-            
-            <a href="{{ route('admin.members.create') }}" 
-               class="px-5 h-11 bg-[#D21502] hover:bg-[#b01101] text-white font-poppins font-semibold text-sm rounded-xl transition-all shadow-sm flex items-center justify-center gap-2 shrink-0">
+
+            <a href="{{ route('admin.members.create') }}"
+               class="flex h-11 w-full shrink-0 items-center justify-center gap-2 rounded-xl bg-[#D21502] px-5 font-poppins text-sm font-semibold text-white shadow-sm transition-all hover:bg-[#b01101] sm:w-auto">
                 <i class="fa-solid fa-plus"></i>
                 <span>Tambah Member Baru</span>
             </a>
@@ -71,15 +71,15 @@
                                     {{ $member->role ?? '-' }}
                                 </td>
 
-                                <td class="py-4 px-6 text-center">
+                                <td class="whitespace-nowrap px-6 py-4 text-center">
                                     <div class="flex items-center justify-center gap-2">
-                                        
+
                                         @if(in_array($member->category, ['developer', 'designer']))
                                             <form action="{{ route('admin.members.moveToAlumni', $member->id) }}" method="POST" onsubmit="return confirm('Pindahkan {{ $member->name }} ke Alumni?')">
                                                 @csrf
                                                 @method('PATCH')
-                                                <button type="submit" 
-                                                        class="opacity-0 group-hover:opacity-100 transition-opacity duration-200 px-3 py-1.5 rounded-lg bg-amber-50 hover:bg-amber-100 text-amber-700 font-poppins text-xs font-semibold flex items-center gap-1 border border-amber-200 shadow-xs" 
+                                                <button type="submit"
+                                                        class="shadow-xs flex items-center gap-1 rounded-lg border border-amber-200 bg-amber-50 px-3 py-1.5 font-poppins text-xs font-semibold text-amber-700 opacity-100 transition-opacity duration-200 hover:bg-amber-100 lg:opacity-0 lg:group-hover:opacity-100"
                                                         title="Pindahkan ke Alumni">
                                                     <i class="fa-solid fa-user-graduate text-xs"></i>
                                                     <span>Ke Alumni</span>
